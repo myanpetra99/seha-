@@ -19,10 +19,39 @@ export default function getStaticProps() {
       role: "COO",
       image: "/muhammad_fadhil.jpeg",
     },
+    {
+      name: "dr. PURWOKO, Sp. An, KAKV, KAO",
+      role: "Komisaris",
+      image: "/dokter_purwoko.jpeg",
+    },
+    {
+      name: "Gunawan Wibisono, S. Ked",
+      role: "CEO",
+      image: "/gunawan_wibisono.jpeg",
+    },
+    {
+      name: "Muhammad Fadhil Abdul B, S. T",
+      role: "COO",
+      image: "/muhammad_fadhil.jpeg",
+    }, {
+      name: "dr. PURWOKO, Sp. An, KAKV, KAO",
+      role: "Komisaris",
+      image: "/dokter_purwoko.jpeg",
+    },
+    {
+      name: "Gunawan Wibisono, S. Ked",
+      role: "CEO",
+      image: "/gunawan_wibisono.jpeg",
+    },
+    {
+      name: "Muhammad Fadhil Abdul B, S. T",
+      role: "COO",
+      image: "/muhammad_fadhil.jpeg",
+    },
   ];
   return (
     <main>
- <Navbar darkMode={true} />
+ <Navbar darkMode={false} />
       <section className=" px-11 md:px-24 mt-24">
         <div className="flex justify-center items-center space-x-5">
           <svg
@@ -116,9 +145,9 @@ export default function getStaticProps() {
             biasa kepada pasien
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-4  md:space-x-14 md:p-24 p-10">
+        <div className="grid grid-cols-1 md:grid-cols-4 md:p-24 p-10">
           {Members.map((member, index) => (
-            <div className="flex flex-col justify-center items-center md:items-start space-y-0 md:space-y-5 md:mt-0 mt-7" key={index}>
+            <div className="flex flex-col justify-center items-center md:items-start space-y-0 md:space-y-5  mt-7" key={index}>
               <Image
                 src={member.image}
                 alt="team-member"

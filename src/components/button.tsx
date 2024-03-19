@@ -1,4 +1,8 @@
 import React, { useState } from "react";
+import Image from "next/image";
+import { DeviceFrameset } from "react-device-frameset";
+import "react-device-frameset/styles/marvel-devices.css";
+
 interface RadioButton {
   name: string;
   iframeSrc: string;
@@ -68,29 +72,76 @@ const icons: { [key: string]: (fill: string) => JSX.Element } = {
 
 export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
   const [selectedOption, setSelectedOption] = useState<string | null>("0");
-
+  const mockDisplayWebsite = [
+    {
+      name: "Rumah Sakit",
+      iframeSrc: "/laptop_mock.png",
+    },
+    {
+      name: "Klinik",
+      iframeSrc: "/laptop_mock.png",
+    },
+    {
+      name: "Dokter Mandiri",
+      iframeSrc: "/laptop_mock3.png",
+    },
+    {
+      name: "Bidan Mandiri",
+      iframeSrc: "/laptop_mock.png",
+    },
+  ];
   const handleSelectOption = (option: string) => {
     setSelectedOption(option);
   };
 
+  const displaySrc = selectedOption
+    ? mockDisplayWebsite[parseInt(selectedOption)]?.iframeSrc
+    : "/laptop_mock.png";
+
   return (
-    <div className="mt-8 flex flex-wrap md:grid md:grid-cols-3  justify-center items-center">
-      {buttons.map((btn, idx) => (
-        <button
-          key={idx}
-          className={`flex whitespace-nowrap px-5 py-2 rounded-full items-center justify-center space-x-3 ${
-            selectedOption === idx.toString()
-              ? "bg-[#307BC4] text-white"
-              : "bg-white text-[#307BC4]"
-          } `}
-          onClick={() => handleSelectOption(idx.toString())}
-        >
-          {icons[btn.icon.toString()](
-            selectedOption === idx.toString() ? "white" : "#307BC4"
-          )}
-        <p className="">  {btn.name}</p>
-        </button>
-      ))}
+    <div className="grid grid-cols-1 md:grid-cols-2 -mt-44 md:px-20 mb-11">
+      <div className="flex justify-center items-center px-16 space-x-4">
+      <div className="scale-[0.3] md:scale-50 -ml-[50vw] md:-ml-0 w-full -mb-52 md:-mb-0">
+         <DeviceFrameset device="MacBook Pro" color="black" >
+         <div className="overflow-auto h-full w-full relative">
+            <Image src={displaySrc} alt="mockup web" width={500} height={500} className="h-full object-cover w-full"/>
+          </div>
+        </DeviceFrameset>{" "}
+         </div>
+      </div>
+
+      <div className="flex justify-center items-center px-11 md:px-16 space-y-4">
+        <div>
+          <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
+            Electronic Medical Record
+          </h1>
+
+          <h2 className="font-Poppins font-light text-[16px] text-[#274760]">
+            Dengan fitur Rekam Medis Elektronik yang luas, kembangkan Layanan
+            EMR Anda. Untuk fitur lebih lanjut hubungi kami
+          </h2>
+          <div className="">
+            <div className="mt-8 flex flex-wrap md:grid md:grid-cols-3  justify-center items-center">
+              {buttons.map((btn, idx) => (
+                <button
+                  key={idx}
+                  className={`flex whitespace-nowrap px-5 border-2 border-solid py-2 rounded-full items-center justify-center space-x-3 m-1 ${
+                    selectedOption === idx.toString()
+                      ? "bg-[#307BC4] text-white border-white"
+                      : "bg-white text-[#307BC4] border-[#307BC4]"
+                  } `}
+                  onClick={() => handleSelectOption(idx.toString())}
+                >
+                  {icons[btn.icon.toString()](
+                    selectedOption === idx.toString() ? "white" : "#307BC4"
+                  )}
+                  <p className=""> {btn.name}</p>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

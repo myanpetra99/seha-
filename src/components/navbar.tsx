@@ -18,7 +18,7 @@ export default function Header(props: NavbarProps) {
   ];
   return (
     
-    <div className="flex sticky items-center w-full justify-between md:justify-start md:absolute bg-white  md:bg-transparent  top-0 p-8 md:py-11 md:px-28 font-Poppins md:text-[1.3em]">
+    <div className="flex sticky items-center w-full justify-between md:justify-start md:absolute bg-white  md:bg-transparent  top-0 p-8 md:py-11 md:px-28 font-Poppins md:text-[1.3em] z-50">
       <Link className="hidden md:block" href="/">
       {darkMode ? (
           <svg
@@ -204,7 +204,7 @@ export default function Header(props: NavbarProps) {
         top: 0;
         left: 0;
         background: white;
-        z-index: 10;
+        50index: 10;
         display: flex;
         flex-direction: column;
         justify-content: space-evenly;

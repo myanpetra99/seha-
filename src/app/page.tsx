@@ -115,15 +115,15 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={true} />
-      <section className="bg-[url('/hero.jpeg')] bg-cover">
+      <section className="bg-[url('/hero.jpeg')] bg-cover bg-center md:bg-cover">
         <div className=" bg-gradient-to-r from-[#3D5B73]  to-transparent z-10 text-white font-Poppins">
-          <div className="grid md:grid-cols-2 p-11 md:p-28">
-            <div className="">
+          <div className="md:h-screen grid md:grid-cols-2 p-11 md:p-28">
+            <div className="md:mt-16">
               <h1 className=" font-bold text-[3em] mt-10">
-                SEHA <span className="text-red-500">+</span>
-                <br></br> Now Simplified for <span className="text-[1.5em]">Everyone</span>{" "}
+                SEHA <span className="text-red-500  lg:break-before-auto">+</span>
+                <br></br> Now Simplified <br className="hidden lg:block"></br>  for <span className="text-[1.5em]">Everyone</span>{" "}
               </h1>
-              <h2 className="opacity-65">
+              <h2 className="opacity-65 font-Poppins text-[1em]">
                 SEHA+ adalah cara baru untuk mendapatkan rekam medis yang
                 efisien. Kami menawarkan alat serupa dengan yang disediakan oleh
                 klinik dan rumah sakit untuk uji coba gratis dan harga

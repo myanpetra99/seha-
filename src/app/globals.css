@@ -9,6 +9,22 @@
   display: none;
 }
 
+
+.marvel-device {
+  display: block;
+  
+}
+
+.marvel-device .scene{
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+}
+
+.marvel-device img {
+  height: auto;
+}
+
+
 @font-face { 
   font-family: "poppins"; 
   font-weight: 300;

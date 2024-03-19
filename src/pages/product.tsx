@@ -3,6 +3,8 @@ import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
 import { CheckIcon, PhoneIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
+import { DeviceFrameset } from "react-device-frameset";
+import "react-device-frameset/styles/marvel-devices.css";
 
 export default function getStaticProps() {
 
@@ -34,11 +36,11 @@ export default function getStaticProps() {
 
   return (
     <main>
-       <Navbar darkMode={true} />
+       <Navbar darkMode={false} />
       <section className=" bg-[url('/hero3.png')] bg-cover">
-        <div className=" md:h-screen  ">
-          <div className="grid grid-cols-1 md:grid-cols-2 p-12 md:p-28">
-            <div className="">
+        <div className="">
+          <div className="md:h-screen grid grid-cols-1 md:grid-cols-2 p-12 md:p-28">
+            <div className="flex flex-col justify-center items-center">
               <h1 className=" font-medium text-[3em] md:text-[64px] text-[#274760]">
                 Optimalkan Layanan Kesehatan Anda dengan SEHA+
               </h1>
@@ -71,13 +73,17 @@ export default function getStaticProps() {
       </section>
 
       <section>
-        <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-16">
-          <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16 md:space-x-4">
-            <iframe className="w-full"
-              src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2F77qtesMSgCaKlWOvqje61K%2FSEHA-ANC---Mobile-App-(Copy)%3Ftype%3Ddesign%26node-id%3D9-3%26t%3DeHA3j1IT7b0ma29G-1%26scaling%3Dscale-down%26page-id%3D1%253A2%26starting-point-node-id%3D9%253A3%26mode%3Ddesign%26hide-ui%3D1"
-            ></iframe>
+        <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-5">
+          <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16  md:-space-x-14">
+          <div className="scale-50 md:scale-50 w-full -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+         <DeviceFrameset device="iPhone X" color="black" >
+         <div className="overflow-auto h-[1000px] w-full relative">
+            <Image src={"/seha+mobile.png"} alt="mockup web" width={500} height={500} className="h-full object-cover"/>
+          </div>
+        </DeviceFrameset>{" "}
+         </div>
             <div>
-              <h1 className="font-Poppins font-medium text-[24px]">
+              <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
                 AtenatalCare
               </h1>
               <h2 className="font-thin text-[16px] text-[#274760]">
@@ -91,53 +97,29 @@ export default function getStaticProps() {
               </h2>
             </div>
           </div>
-          <div className="flex flex-col md:flex-row justify-center items-start  px-5 space-x-5 md:px-16 md:space-x-4">
-            <iframe
-            className="w-full"
-              src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2F77qtesMSgCaKlWOvqje61K%2FSEHA-ANC---Mobile-App-(Copy)%3Ftype%3Ddesign%26node-id%3D9-3%26t%3DeHA3j1IT7b0ma29G-1%26scaling%3Dscale-down%26page-id%3D1%253A2%26starting-point-node-id%3D9%253A3%26mode%3Ddesign%26hide-ui%3D1"
-            ></iframe>
-            <div>
-              <h1 className="font-Poppins font-medium text-[24px]">SEHA+</h1>
-              <h2 className="font-thin text-[16px] text-[#274760]">
-                SEHA+ Diagnose, alat diagnostik bertenaga AI dari SEHA+,
-                mengubah diagnosis penyakit dengan algoritme canggihnya. Alat
-                ini menawarkan wawasan yang tepat dan cepat dengan menganalisis
-                gejala dan data medis, sehingga meningkatkan perawatan pasien.
-                SEHA+ Diagnose mewujudkan inovasi, meningkatkan akurasi dan
-                efisiensi diagnosis bagi para profesional kesehatan.{" "}
-              </h2>
-            </div>
+          <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16 md:-space-x-14">
+          <div className="scale-50 md:scale-50 w-full -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+         <DeviceFrameset device="iPhone X" color="black" >
+         <div className="overflow-auto h-[1000px] w-full relative">
+            <Image src={"/seha+mobile.png"} alt="mockup web" width={500} height={500} className="h-full object-cover"/>
           </div>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2  md:p-16 my-10">
-          <div className="flex justify-center items-center px-16 space-x-4">
-            <Image src={"/Macbook.png"} alt="phone" width={400} height={100} />
-          </div>
-          <div className="flex justify-center items-center px-11 md:px-16 space-y-4">
+        </DeviceFrameset>{" "}
+         </div>
             <div>
-           
-              <h1 className="font-Poppins font-medium text-[24px]">
-                Electronic Medical Record
+              <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
+              SEHA+
               </h1>
-              
-              <h2 className="font-Poppins font-light text-[16px] text-[#274760]">
-                Dengan fitur Rekam Medis Elektronik yang luas, kembangkan
-                Layanan EMR Anda. Untuk fitur lebih lanjut hubungi kami
+              <h2 className="font-thin text-[16px] text-[#274760]">
+              SEHA+ Diagnose, alat diagnostik bertenaga AI dari SEHA+, mengubah diagnosis penyakit dengan algoritme canggihnya. Alat ini menawarkan wawasan yang tepat dan cepat dengan menganalisis gejala dan data medis, sehingga meningkatkan perawatan pasien. SEHA+ Diagnose mewujudkan inovasi, meningkatkan akurasi dan efisiensi diagnosis bagi para profesional kesehatan.
               </h2>
-              <div className="block md:hidden">
-                  <RadioButtonGroup buttons={radioButton} />
-                </div>
-                <div className="hidden md:block">
-                  <RadioButtonGroup buttons={radioButton} />
-              </div>
-              
             </div>
           </div>
         </div>
+        <RadioButtonGroup buttons={radioButton} />
       </section>
 
       <section>
-        <div className="flex flex-col md:grid md:grid-cols-2 px-5 md:px-32">
+        <div className="flex flex-col md:grid md:grid-cols-2 justify-center items-end px-5 md:px-36 mt-40">
           <Image
             src={"/doctor.png"}
             alt="doctor image"
@@ -145,7 +127,7 @@ export default function getStaticProps() {
             height={500}
             className="order-last md:order-1"
           />
-          <div>
+          <div className="order-1 md:order-last">
             <h1 className="font-Poppins font-medium text-[#274760] text-[2em] md:text-[36px]">
               Untuk Demo Gratis <br></br>Segera Hubungi Kami
             </h1>

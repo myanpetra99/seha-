@@ -1,7 +1,7 @@
 import { FaTwitter, FaFacebook, FaLinkedin, FaInstagram } from "react-icons/fa";
 export default function Footer() {
   return (
-    <footer className=" flex flex-col md:flex-row  bg-[#274760] p-11 md:p-32 text-white font-Poppins font-light">
+    <footer className=" flex flex-col md:flex-row  bg-[#274760] p-11 md:p-11 text-white font-Poppins font-light">
       <div className="flex flex-col p-5 md:px-11">
         <h1 className=" font-bold text-[28px]">
           SEHA <span className="text-red-500">+</span>
