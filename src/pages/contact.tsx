@@ -32,7 +32,7 @@ export default function getStaticProps() {
             />
           </svg>
           <h1 className=" font-Poppins font-medium text-[24px] text-[#307BC4]">
-            Document
+          Contact Us
           </h1>
         </div>
         <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[2em] md:text-[48px]">

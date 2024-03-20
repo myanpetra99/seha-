@@ -75,7 +75,7 @@ export default function getStaticProps() {
       <section>
         <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-5">
           <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16  md:-space-x-14">
-          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
          <iframe src="/index.html" width="100%" height="100%" />
@@ -98,7 +98,7 @@ export default function getStaticProps() {
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16 md:-space-x-14">
-          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
             <Image src={"/seha+mockup.jpg"} alt="mockup web" width={500} height={500} className="object-cover w-full"/>
@@ -167,7 +167,7 @@ export default function getStaticProps() {
             <h1 className="font-Poppins font-medium text-[2em] md:text-[36px]">
               Punya Pertanyaan? Kami siap membantu 24 jam
             </h1>
-            <h2 className="font-Poppins font-light opacity-65">
+            <h2 className="font-Poppins font-light opacity-65 text-[1.2em] my-5">
               With the Seha app, you can make it easier by streamlining health
               services without trouble
             </h2>

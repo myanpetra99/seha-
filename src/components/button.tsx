@@ -101,7 +101,7 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 -mt-44 md:px-20 mb-11">
       <div className="flex justify-center items-center px-16 space-x-4">
-      <div className=" scale-[0.3] md:scale-50 -ml-[50vw] md:-ml-0  -mb-52 md:-mb-0  h-full ">
+      <div className=" scale-[0.3] md:scale-50  md:-ml-0  -mb-52 md:-mb-0  h-full ">
          <DeviceFrameset device="MacBook Pro" color="black" >
          <div className="overflow-auto h-full w-full relative">
             <Image src={displaySrc} alt="mockup web" width={500} height={500} className=" object-cover w-full"/>

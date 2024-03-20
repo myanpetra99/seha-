@@ -156,11 +156,11 @@ export default function Header(props: NavbarProps) {
               </svg>
             </div>
 
-            <ul className="MENU-LINK-MOBILE-OPEN flex flex-col items-center font-Poppins justify-between min-h-[250px]">
+            <ul className="MENU-LINK-MOBILE-OPEN flex flex-col items-center font-Poppins justify-between min-h-[250px] -mt-48 ">
 
       {
             menu.map((item, index) => (
-                <Link key={index} href={item.url} className="text-[#274760]">
+                <Link key={index} href={item.url} className=" text-[#3D5B73] hover:bg-[#307BC4] hover:text-white p-2 rounded-full">
                     {item.title}
                 </Link>
             )
