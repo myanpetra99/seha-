@@ -22,7 +22,7 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={false} />
-      <section className="min-h-screen md:px-24 mt-24">
+      <section className="min-h-screen md:px-24 mt-24 md:mt-52">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -50,10 +50,10 @@ export default function getStaticProps() {
               key={index}
             >
               <div className="flex flex-col space-y-5">
-                <h3 className="font-Poppins text-center text-[#274760] font-medium text-[24px]">
+                <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[24px]">
                   {document.title}
                 </h3>
-                <h4 className="font-Poppins text-center text-[#274760] text-[16px] font-thin">
+                <h4 className="font-Poppins text-center md:text-left text-[#274760] text-[16px] font-thin">
                   {document.filename}
                 </h4>
               </div>

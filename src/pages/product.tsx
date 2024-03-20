@@ -75,10 +75,10 @@ export default function getStaticProps() {
       <section>
         <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-5">
           <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16  md:-space-x-14">
-          <div className="scale-50 md:scale-50 w-full -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
-            <Image src={"/seha+mobile.png"} alt="mockup web" width={500} height={500} className="h-full object-cover"/>
+         <iframe src="/index.html" width="100%" height="100%" />
           </div>
         </DeviceFrameset>{" "}
          </div>
@@ -98,10 +98,10 @@ export default function getStaticProps() {
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16 md:-space-x-14">
-          <div className="scale-50 md:scale-50 w-full -mb-52 md:-mb-0 md:-mt-56 -mt-28">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
-            <Image src={"/seha+mobile.png"} alt="mockup web" width={500} height={500} className="h-full object-cover"/>
+            <Image src={"/seha+mockup.jpg"} alt="mockup web" width={500} height={500} className="object-cover w-full"/>
           </div>
         </DeviceFrameset>{" "}
          </div>

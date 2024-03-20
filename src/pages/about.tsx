@@ -52,7 +52,7 @@ export default function getStaticProps() {
   return (
     <main>
  <Navbar darkMode={false} />
-      <section className=" px-11 md:px-24 mt-24">
+      <section className=" px-11 md:px-24 mt-24 md:mt-52">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -74,7 +74,7 @@ export default function getStaticProps() {
           We are here to help the patient to get their accuracy of diagnoses
         </h1>
         <div className="grid grid-cols-1 md:grid-cols-2 my-24">
-          <Image src={"/3doctors.avif"} alt="phone" className="w-100" width={500} height={350} />
+          <Image src={"/3doctors.avif"} alt="phone" className="w-" width={500} height={350} />
           <div>
             <h2 className="font-Poppins font-medium text-[#274760] text-[24px] mt-11 md:mt-0">
               Mengembangkan diagnosis yang akurat melalui prinsip kepedulian:

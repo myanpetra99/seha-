@@ -152,11 +152,15 @@ export default function getStaticProps() {
       </section>
       <section>
         <div className="flex flex-col justify-center items-center">
-          <h1 className="my-10 text-[1.5em] text-center md:text-[2em] font-Poppins">
+          <h1 className="my-10 text-[1.5em] text-center md:text-[2.5em] font-Poppins text-[#274760]">
             <span className=" font-bold text-[#307BC4] ">Fokus</span> SEHA+ dalam
             Layanan Kesehatan{" "}
           </h1>
-          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.5em]  md:text-[2em]">
+          <svg width="360" height="16" viewBox="0 0 360 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.5 6.5C0.671573 6.5 0 7.17157 0 8C0 8.82843 0.671573 9.5 1.5 9.5V6.5ZM343.5 8C343.5 12.4183 347.082 16 351.5 16C355.918 16 359.5 12.4183 359.5 8C359.5 3.58172 355.918 0 351.5 0C347.082 0 343.5 3.58172 343.5 8ZM1.5 9.5H351.5V6.5H1.5V9.5Z" fill="#CFDEED"/>
+</svg>
+
+          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.5em]  md:text-[3em] md:my-24">
             “ Menjadi Pilar Utama dalam Pengembangan Ekosistem <br></br> Layanan
             Kesehatan Berbasis Teknologi di Indonesia “
           </h2>
