@@ -42,7 +42,7 @@ export default function Stepper({ steps }: StepperProps) {
                   }`}
                 >
                   <p
-                    className={`text-center font-Poppins text-balance mt-24 md:mt-44 text-[11px] md:text-[1em] ${
+                    className={`text-center font-Poppins text-balance mt-24 md:mt-44 text-[11px] md:text-[1.3em] ${
                       index == currentStep ? "text-black" : "text-[#CFDEED]"
                     }`}
                   >

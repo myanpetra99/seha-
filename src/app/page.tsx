@@ -17,7 +17,7 @@ export default function getStaticProps() {
       img: "/stepimage-1.png",
     },
     {
-      label: "Tentang Layanan Kesehatan Indonesia",
+      label: "Layanan Kesehatan Indonesia",
       content:
         "Keterbatasan akses ke fasilitas kesehatan yang berkualitas, waktu tunggu yang panjang, dan kurangnya transparansi dalam administrasi layanan kesehatan merupakan sebagian dari tantangan yang dihadapi. Ditambah lagi, kesenjangan informasi antara pasien dan penyedia layanan kesehatan seringkali menambah kompleksitas dalam proses pengobatan dan perawatan. Masalah ini diperparah dengan prevalensi tinggi penyakit kronis dan kebutuhan mendesak untuk pemantauan kesehatan preventif yang lebih baik.",
       img: "/stepimage-2.png",
@@ -35,7 +35,7 @@ export default function getStaticProps() {
       img: "/stepimage-4.png",
     },
     {
-      label: "Layanan SEHA+",
+      label: "Tentang Layanan SEHA+",
       content:
         "Dengan komitmen kuat pada inovasi dan kualitas, SEHA+ berdiri di garis depan revolusi kesehatan elektronik. Kami berupaya keras untuk memberdayakan individu dan komunitas dengan alat-alat yang mereka butuhkan untuk mengelola kesehatan mereka dengan lebih baik. Dari pembuatan rekam medis elektronik yang mudah diakses hingga pengembangan aplikasi pemantauan kesehatan yang intuitif, kami berdedikasi untuk membawa perubahan positif dalam layanan kesehatan di Indonesia dan di luar.",
       img: "/stepimage-5.png",
@@ -139,11 +139,11 @@ export default function getStaticProps() {
         </div>
       </section>
      <CarouselComponent />
-      <section className="flex flex-col justify-center items-center font-Poppins">
-        <h2 className="text-[#274760] text-[2em]  font-medium">
+      <section className="flex flex-col justify-center items-center font-Poppins mt-11">
+        <h2 className="text-[#274760] text-[3em]  font-medium">
           Perjalanan Kami
         </h2>
-        <h3 className="text-[#274760] text-[1em] text-center  font-light my-9">
+        <h3 className="text-[#274760] text-[1.5em] text-center  font-light my-9">
           Kami memulai dengan langkah awal menuju inovasi terbaru
         </h3>
       </section>
@@ -172,9 +172,9 @@ export default function getStaticProps() {
           <h1 className="my-5 md:my-10   text-[40px] font-Poppins text-white">
             Kenapa Memilih Seha+{" "}
           </h1>
-          <h1 className="my-5 md:my-10  text-[1em] font-Poppins text-white">
-            Alasan kuat mengapa kami percaya SEHA+ harus menjadi Pilihan Utama
-            Anda untuk layanan kesehatan Anda
+          <h1 className="my-5 md:my-10  text-[1.6em] font-Poppins text-white">
+            Alasan kuat mengapa kami percaya SEHA+ harus menjadi <span className="font-bold">Pilihan Utama</span>
+             &nbsp;Anda untuk layanan kesehatan Anda
           </h1>
           <div className="hidden  md:grid grid-cols-1 md:grid-cols-3 ">
             {cards.map((card, index) => {
@@ -205,8 +205,8 @@ export default function getStaticProps() {
             komprehensif dan andal bagi individu
           </h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 mt-20">
-          <div className="h-auto relative block">
+        <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center">
+          <div className="h-auto relative text-center justify-center">
             <Image
               src={"/image1.jpg"}
               alt="stressout image"
@@ -219,7 +219,7 @@ export default function getStaticProps() {
               alt="trash image"
               height={300}
               width={300}
-              className="rounded-xl z-3 block -mt-52 ml-16 md:-mt-72  md:ml-14 w-48 md:w-72"
+              className="rounded-xl z-3 block -mt-52  md:-mt-72  md:ml-14 w-48 md:w-72"
             />
             <Image
               src={"/image3.png"}
@@ -238,7 +238,7 @@ export default function getStaticProps() {
             </h2>
           </div>
         </div>
-        <div className="md:grid flex flex-col md:grid-cols-2 p-5 md:p-10 mt-20">
+        <div className="md:grid flex flex-col md:grid-cols-2 p-5 md:p-10 mt-20  place-items-center">
           <div className="flex justify-center items-center px-11 order-last md:order-1">
             <h2 className="font-Poppins text-[#274760] italic text-[1.5em] md:text-[24px] leading-loose">
               “Software companies use file formats that do not work on
