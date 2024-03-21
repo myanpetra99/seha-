@@ -41,10 +41,10 @@ export default function getStaticProps() {
         <div className="">
           <div className="md:h-screen grid grid-cols-1 md:grid-cols-2 p-12 md:p-28">
             <div className="flex flex-col justify-center items-center">
-              <h1 className=" font-medium text-[3em] md:text-[64px] text-[#274760]">
+              <h1 className=" font-medium text-[3em] md:text-[5vw] text-[#274760] leading-snug ">
                 Optimalkan Layanan Kesehatan Anda dengan SEHA+
               </h1>
-              <h2 className="font-thin text-[20px] text-[#274760]">
+              <h2 className="font-thin text-[1.5em] text-[#274760] mt-11">
                 Dengan aplikasi Seha, Anda dapat mempermudah pelayanan kesehatan
                 tanpa kendala.
               </h2>
@@ -74,7 +74,7 @@ export default function getStaticProps() {
 
       <section>
         <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-5">
-          <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16  md:-space-x-14">
+          <div className="flex flex-col md:flex-row justify-center items-center md:items-start px-5 space-x-5 md:px-16  md:-space-x-14  md:-ml-24">
           <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
@@ -86,7 +86,7 @@ export default function getStaticProps() {
               <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
                 AtenatalCare
               </h1>
-              <h2 className="font-thin text-[16px] text-[#274760]">
+              <h2 className="font-thin text-[16px] text-[#274760] mt-5">
                 AntenatalCare, aplikasi inovatif SEHA+, menyediakan perawatan
                 kehamilan terintegrasi untuk ibu hamil. Aplikasi ini menawarkan
                 pemantauan kesehatan, pengingat medis, dan kiat-kiat kesehatan
@@ -97,7 +97,7 @@ export default function getStaticProps() {
               </h2>
             </div>
           </div>
-          <div className="flex flex-col md:flex-row justify-center items-start px-5 space-x-5 md:px-16 md:-space-x-14">
+          <div className="flex flex-col md:flex-row justify-center items-center md:items-start  px-5 space-x-5 md:px-16 md:-space-x-14 md:-ml-24">
           <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
@@ -109,7 +109,7 @@ export default function getStaticProps() {
               <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
               SEHA+
               </h1>
-              <h2 className="font-thin text-[16px] text-[#274760]">
+              <h2 className="font-thin text-[16px] text-[#274760] mt-5">
               SEHA+ Diagnose, alat diagnostik bertenaga AI dari SEHA+, mengubah diagnosis penyakit dengan algoritme canggihnya. Alat ini menawarkan wawasan yang tepat dan cepat dengan menganalisis gejala dan data medis, sehingga meningkatkan perawatan pasien. SEHA+ Diagnose mewujudkan inovasi, meningkatkan akurasi dan efisiensi diagnosis bagi para profesional kesehatan.
               </h2>
             </div>
@@ -119,15 +119,15 @@ export default function getStaticProps() {
       </section>
 
       <section>
-        <div className="flex flex-col md:grid md:grid-cols-2 justify-center items-end px-5 md:px-36 mt-40">
+        <div className="flex flex-col md:grid md:grid-cols-2 justify-center items-center px-5 md:px-36 mt-40">
           <Image
             src={"/doctor.png"}
             alt="doctor image"
             width={500}
             height={500}
-            className="order-last md:order-1"
+            className="order-last md:order-1 w-full"
           />
-          <div className="order-1 md:order-last">
+          <div className="order-1 md:order-last ml-5">
             <h1 className="font-Poppins font-medium text-[#274760] text-[2em] md:text-[36px]">
               Untuk Demo Gratis <br></br>Segera Hubungi Kami
             </h1>
@@ -137,26 +137,26 @@ export default function getStaticProps() {
             </h2>
             <div className="flex space-x-5 items-center my-5">
               <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
-                <CheckIcon className="h-8 w-8 text-white " />
+                <CheckIcon className="h-7 w-7 text-white " />
               </div>
 
               <p className="font-Poppins font-medium text-[20px]">Adaptif</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
               <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
-                <CheckIcon className="h-8 w-8 text-white " />
+                <CheckIcon className="h-7 w-7 text-white " />
               </div>
               <p className="font-Poppins font-medium text-[20px]">Responsif</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
               <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
-                <CheckIcon className="h-8 w-8 text-white " />
+                <CheckIcon className="h-7 w-7 text-white " />
               </div>
               <p className="font-Poppins font-medium text-[20px]">Mudah</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
               <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
-                <CheckIcon className="h-8 w-8 text-white " />
+                <CheckIcon className="h-7 w-7 text-white " />
               </div>
               <p className="font-Poppins font-medium text-[20px]">Efisien</p>
             </div>

@@ -110,13 +110,13 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
          </div>
       </div>
 
-      <div className="flex justify-center items-center px-11 md:px-16 space-y-4">
+      <div className="flex justify-center items-center px-11 md:px-16 space-y-4 ">
         <div>
           <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
             Electronic Medical Record
           </h1>
 
-          <h2 className="font-Poppins font-light text-[16px] text-[#274760]">
+          <h2 className="font-Poppins font-light text-[16px] text-[#274760] mt-5">
             Dengan fitur Rekam Medis Elektronik yang luas, kembangkan Layanan
             EMR Anda. Untuk fitur lebih lanjut hubungi kami
           </h2>
@@ -125,7 +125,7 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
               {buttons.map((btn, idx) => (
                 <button
                   key={idx}
-                  className={`flex whitespace-nowrap px-5 border-2 border-solid py-2 rounded-full items-center justify-center space-x-3 m-1 ${
+                  className={`flex whitespace-nowrap min-w-fit border-2 border-solid px-2 py-2 rounded-full items-center justify-center space-x-2 m-1 ${
                     selectedOption === idx.toString()
                       ? "bg-[#307BC4] text-white border-white"
                       : "bg-white text-[#307BC4] border-[#307BC4]"

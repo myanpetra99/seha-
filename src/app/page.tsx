@@ -117,20 +117,20 @@ export default function getStaticProps() {
        <Navbar darkMode={true} />
       <section className="bg-[url('/hero.jpeg')] bg-cover bg-center md:bg-cover">
         <div className=" bg-gradient-to-r from-[#3D5B73]  to-transparent z-10 text-white font-Poppins">
-          <div className="md:h-screen grid md:grid-cols-2 p-11 md:p-28">
+          <div className="h-fit min-h-[90vh] grid md:grid-cols-2 p-7 md:p-14">
             <div className="md:mt-16">
               <h1 className=" font-bold text-[3em] mt-10">
                 SEHA <span className="text-red-500  lg:break-before-auto">+</span>
                 <br></br> Now Simplified <br className="hidden lg:block"></br>  for <span className="text-[1.5em]">Everyone</span>{" "}
               </h1>
-              <h2 className="opacity-65 font-Poppins text-[1em]">
+              <h2 className="opacity-65 font-Poppins text-[1em] md:text-[1.2em] mt-5">
                 SEHA+ adalah cara baru untuk mendapatkan rekam medis yang
                 efisien. Kami menawarkan alat serupa dengan yang disediakan oleh
                 klinik dan rumah sakit untuk uji coba gratis dan harga
                 didasarkan pada kesepakatan dan bukan jaringan rencana kesehatan
                 yang membatasi.
               </h2>
-              <button className="btn my-16 md:my-32 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full">
+              <button className="btn mt-16 md:mt-24 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full">
                 <PhoneIcon className="h-5 w-5" />
                 <p className="mx-2">Contact Us</p>
               </button>
@@ -160,7 +160,7 @@ export default function getStaticProps() {
 <path d="M1.5 6.5C0.671573 6.5 0 7.17157 0 8C0 8.82843 0.671573 9.5 1.5 9.5V6.5ZM343.5 8C343.5 12.4183 347.082 16 351.5 16C355.918 16 359.5 12.4183 359.5 8C359.5 3.58172 355.918 0 351.5 0C347.082 0 343.5 3.58172 343.5 8ZM1.5 9.5H351.5V6.5H1.5V9.5Z" fill="#CFDEED"/>
 </svg>
 
-          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.5em]  md:text-[3em] md:my-24">
+          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.3em] px-8 md:px-24  md:text-[3em] md:my-24">
             “ Menjadi Pilar Utama dalam Pengembangan Ekosistem <br></br> Layanan
             Kesehatan Berbasis Teknologi di Indonesia “
           </h2>

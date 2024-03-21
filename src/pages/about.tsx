@@ -52,7 +52,7 @@ export default function getStaticProps() {
   return (
     <main>
  <Navbar darkMode={false} />
-      <section className=" px-11 md:px-24 mt-24 md:mt-52">
+      <section className=" px-11 md:px-24 mt-7 md:mt-52">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"

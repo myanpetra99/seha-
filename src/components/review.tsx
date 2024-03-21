@@ -20,6 +20,8 @@ export default function Review(
   { reviews }: ReviewProps,
   numberPerPage: number = 2
 ) {
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [loaded, setLoaded] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const sliderContainerRef = useRef<HTMLDivElement>(null);
   const [sliderRef, slider] = useKeenSlider<HTMLDivElement>({
@@ -35,6 +37,12 @@ export default function Review(
       },
     },
     slides: { perView: 1 },
+    slideChanged(slider) {
+      setCurrentSlide(slider.track.details.rel);
+    },
+    created() {
+      setLoaded(true);
+    },
   });
 
   // Listen for resize events
@@ -64,7 +72,8 @@ export default function Review(
   }, [slider]);
 
   return (
-    <section className="flex overflow-hidden max-w-screen" ref={sliderRef}>
+    <section className=" max-w-screen my-10"  ref={sliderRef}>
+      <div className="flex overflow-hidden">
       <div className="keen-slider">
         {reviews.map((review, index) => {
           return (
@@ -95,6 +104,26 @@ export default function Review(
           );
         })}
       </div>
+      </div>
+      {loaded && slider.current && (
+        <div className="dots ">
+          {[
+            ...Array.from(
+              Array(slider.current.track.details.slides.length).keys()
+            ),
+          ].map((idx) => {
+            return (
+              <button
+                key={idx}
+                onClick={() => {
+                  slider.current?.moveToIdx(idx);
+                }}
+                className={"dot" + (currentSlide === idx ? " active" : "")}
+              ></button>
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }
