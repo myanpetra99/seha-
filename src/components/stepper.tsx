@@ -22,7 +22,7 @@ export default function Stepper({ steps }: StepperProps) {
 
   return (
     <div>
-      <div className="flex items-center justify-center px-16">
+      <div className="flex items-center justify-center md:px-">
         {steps.map((step, index) => {
           return (
             <div
