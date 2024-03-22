@@ -18,7 +18,7 @@ export default function Card({ title, description, img }: CardProps) {
       </div>
       <div className="flex flex-col justify-center items-center md:items-start font-Poppins text-[#274760]">
         <h3 className="text-[1.5vw] font-Poppins mt-4">{title}</h3>
-        <p className="mt-4 leading-loose text-[1.2vw]">{description}</p>
+        <p className="mt-4 leading-loose text-[1.2vw] font-thin">{description}</p>
       </div>
     </div>
   );
