@@ -230,7 +230,7 @@ export default function getStaticProps() {
             />
           </div>
           <div className="flex justify-center items-center px-12 md:px-24">
-            <h2 className="font-Poppins text-[#274760] italic text-[1em] mt-10 md:p-24 md:mt-0 md:text-[24px] leading-loose">
+            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] mt-10 md:p-24 md:mt-0 leading-loose">
               “The information that they contain is often remarkably incomplete
               and inaccurate. Electronic records are very clunky to use, and
               most—an average of 80 percent—of each note is simply copied and
@@ -240,7 +240,7 @@ export default function getStaticProps() {
         </div>
         <div className="md:grid flex flex-col md:grid-cols-2 p-5 md:p-10 mt-20  place-items-center">
           <div className="flex justify-center items-center px-11 order-last md:order-1">
-            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] leading-loose md:p-24">
+            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] leading-loose md:p-24  mt-11">
               “Software companies use file formats that do not work on
               competitors’ software”
             </h2>
