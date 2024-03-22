@@ -196,41 +196,41 @@ export default function getStaticProps() {
 
       </section>
       <section>
-        <div className=" flex justify-center flex-col items-center md:mt-0 mt-32 ">
-          <h1 className="my-10 text-[2em]  md:text-[40px] font-Poppins  text-[#274760]">
+        <div className=" flex justify-center flex-col items-center md:mt-11 mt-32 ">
+          <h1 className="my-10 text-[2em]  md:text-[2.5em] font-Poppins  text-[#274760] font-medium">
             Komitmen Kami
           </h1>
-          <h1 className=" text-[20px] font-Poppins font-light text-[#274760] text-center">
+          <h1 className=" text-[1.5em] font-Poppins font-light text-[#274760] text-center">
             Kami berdedikasi untuk menyediakan layanan kesehatan yang
             komprehensif dan andal bagi individu
           </h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center ">
           <div className="h-auto relative text-center justify-center">
             <Image
               src={"/image1.jpg"}
               alt="stressout image"
               height={350}
               width={350}
-              className="rounded-xl  z-1 block  ml-44   md:ml-64 w-48 md:w-72   object-cover"
+              className="rounded-xl  z-1 block  ml-44   md:ml-64 w-48 md:w-96   object-cover"
             />
             <Image
               src={"/image2.jpeg"}
               alt="trash image"
               height={300}
               width={300}
-              className="rounded-xl z-3 block -mt-52  md:-mt-72  md:ml-14 w-48 md:w-72"
+              className="rounded-xl z-3 block -mt-52  md:-mt-80  md:ml-14 w-48 md:w-96"
             />
             <Image
               src={"/image3.png"}
               alt="mother image"
               height={500}
               width={500}
-              className="rounded-xl z-2 block -mt-32 ml-24  md:-mt-60  md:ml-48 self-start w-72 md:w-96"
+              className="rounded-xl z-2 block -mt-32 ml-24  md:-mt-80  md:ml-48 self-start w-72 md:w-[32rem]"
             />
           </div>
           <div className="flex justify-center items-center px-12 md:px-24">
-            <h2 className="font-Poppins text-[#274760] italic text-[1em] mt-10 md:mt-0 md:text-[24px] leading-loose">
+            <h2 className="font-Poppins text-[#274760] italic text-[1em] mt-10 md:p-24 md:mt-0 md:text-[24px] leading-loose">
               “The information that they contain is often remarkably incomplete
               and inaccurate. Electronic records are very clunky to use, and
               most—an average of 80 percent—of each note is simply copied and
@@ -240,7 +240,7 @@ export default function getStaticProps() {
         </div>
         <div className="md:grid flex flex-col md:grid-cols-2 p-5 md:p-10 mt-20  place-items-center">
           <div className="flex justify-center items-center px-11 order-last md:order-1">
-            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] md:text-[24px] leading-loose">
+            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] leading-loose md:p-24">
               “Software companies use file formats that do not work on
               competitors’ software”
             </h2>
@@ -278,7 +278,7 @@ export default function getStaticProps() {
         </div>
       </section>
       <section>
-        <div className="flex justify-center mt-10">
+        <div className="flex justify-center mt-32">
           <h1 className="font-Poppins text-[2em] text-center md:text-[40px]">
             Apa <span className="text-[#307BC4] font-bold">pendapat</span>{" "}
             orang-orang tentang SEHA+
