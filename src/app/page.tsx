@@ -13,31 +13,31 @@ export default function getStaticProps() {
     {
       label: "Prospek Kesehatan Indonesia",
       content:
-        "Indonesia, sebuah negara kepulauan yang luas dengan populasi yang beragam, menghadapi tantangan unik dalam menyediakan akses layanan kesehatan yang merata dan berkualitas. Dari kota-kota besar hingga ke pelosok desa, disparitas akses menjadi hal yang umum. Dengan infrastruktur yang terbatas dan distribusi sumber daya kesehatan yang tidak merata, banyak warga yang kesulitan mendapatkan layanan kesehatan dasar yang mereka butuhkan.",
+        "Indonesia menghadapi tantangan unik dalam menyediakan layanan kesehatan yang merata. Dengan infrastruktur terbatas dan distribusi sumber daya yang tidak merata, banyak warga kesulitan mendapatkan layanan dasar yang dibutuhkan, terutama di daerah terpencil",
       img: "/stepimage-1.png",
     },
     {
-      label: "Layanan Kesehatan Indonesia",
+      label: "Tantangan dalam Layanan Kesehatan Indonesia",
       content:
-        "Keterbatasan akses ke fasilitas kesehatan yang berkualitas, waktu tunggu yang panjang, dan kurangnya transparansi dalam administrasi layanan kesehatan merupakan sebagian dari tantangan yang dihadapi. Ditambah lagi, kesenjangan informasi antara pasien dan penyedia layanan kesehatan seringkali menambah kompleksitas dalam proses pengobatan dan perawatan. Masalah ini diperparah dengan prevalensi tinggi penyakit kronis dan kebutuhan mendesak untuk pemantauan kesehatan preventif yang lebih baik.",
+        "Keterbatasan akses ke layanan kesehatan berkualitas, waktu tunggu panjang, dan kurangnya transaparansi administrasi menjadi tantangan utama. Kesenjangan informasi dan tingginya jumlah penyakit kronis memerlukan kebutuhan akan pengawasan kesehatan secara proaktif",
       img: "/stepimage-2.png",
     },
     {
       label: "Arah Menuju Inovasi",
       content:
-        "Dalam menghadapi tantangan ini, kami melihat sebuah celah yang signifikan antara kebutuhan masyarakat dan layanan yang tersedia. Terdapat kebutuhan mendesak untuk inovasi yang dapat memperbaiki efisiensi administratif dan kualitas layanan kesehatan. Khususnya, penggunaan teknologi informasi dalam layanan kesehatan masih jauh dari optimal. Kami percaya bahwa teknologi, khususnya kecerdasan buatan, dapat menjadi kunci untuk mengatasi banyak tantangan ini, membuat layanan kesehatan lebih aksesibel, efisien, dan personal.",
+        "Menghadapi tantangan ini, kami menemukan celah besar antara kebutuhan masyarakat dan layanan tersedia. Kami yakin kecerdasan buatan bisa mengatasi tantangan ini, menjadikan layanan kesehatan lebih aksesibel, efisien, dan personal",
       img: "/stepimage-3.png",
     },
     {
       label: "Teknologi Sebagai Solusi",
       content:
-        "Visi kami adalah untuk merevolusi layanan kesehatan dengan mengintegrasikan teknologi AI yang inovatif, membantu mempercepat proses administrasi dan meningkatkan akurasi diagnosis. Produk kami, termasuk SEHA+, CIPTO, dan SEHA ANC, dirancang untuk menjawab kebutuhan spesifik dalam layanan kesehatan, dari administrasi hingga pemantauan kesehatan ibu hamil, dengan tujuan utama untuk menurunkan angka kematian dan meningkatkan kualitas hidup.",
+        "Visi kami adalah merevolusi layanan kesehatan melalui AI, mempercepat administrasi, dan meningkatkan akurasi diagnosis. Produk kami, SEHA +, CIPTO, dan SEHA ANC, ditujukan untuk mengatasi tantangan kesehatan spesifik (termasuk pemantauan kesehatan ibu hamil), demi menurunkan angka kematian dan meningkatkan kualitas hidup",
       img: "/stepimage-4.png",
     },
     {
-      label: "Tentang Layanan SEHA+",
+      label: "Revolusi kesehatan Dimulai - Kelahiran SEHA +",
       content:
-        "Dengan komitmen kuat pada inovasi dan kualitas, SEHA+ berdiri di garis depan revolusi kesehatan elektronik. Kami berupaya keras untuk memberdayakan individu dan komunitas dengan alat-alat yang mereka butuhkan untuk mengelola kesehatan mereka dengan lebih baik. Dari pembuatan rekam medis elektronik yang mudah diakses hingga pengembangan aplikasi pemantauan kesehatan yang intuitif, kami berdedikasi untuk membawa perubahan positif dalam layanan kesehatan di Indonesia dan di luar.",
+        "SEHA + memimpin revolusi kesehatan elektronik dengan komitmen pada inovasi dan kualitas. Kami bertujuan menguatkan individu dan komunitas melalui alat untuk manajemen kesehatan yang lebih baik. Melalui rekam medis elektronik yang mudah diakses dan aplikasi pemantauan kesehatan intuitif, kami berdedikasi membawa perubahan positif dalam layanan kesehatan, baik di Indonesia maupun global.",
       img: "/stepimage-5.png",
     },
   ];
