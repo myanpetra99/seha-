@@ -72,7 +72,7 @@ export default function Review(
   }, [slider]);
 
   return (
-    <section className=" max-w-screen my-10"  ref={sliderRef}>
+    <section className=" max-w-screen mb-11"  ref={sliderRef}>
       <div className="flex overflow-hidden">
       <div className="keen-slider">
         {reviews.map((review, index) => {

@@ -197,7 +197,7 @@ export default function getStaticProps() {
 
       </section>
       <section>
-        <div className=" flex justify-center flex-col items-center md:mt-11 mt-32  p-5">
+        <div className=" flex justify-center flex-col items-center md:mt-11 mt-5  p-5">
           <h1 className="my-10 text-[2em]  md:text-[2.5em] font-Poppins  text-[#274760] font-medium">
             Komitmen Kami
           </h1>
@@ -207,7 +207,7 @@ export default function getStaticProps() {
           </h1>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center">
-          <div className="h-auto relative text-center justify-center  scale-85 md:scale-100">
+          <div className="h-auto relative text-center justify-center  scale-75 md:scale-100">
             <Image
               src={"/image1.jpg"}
               alt="stressout image"
@@ -242,7 +242,7 @@ export default function getStaticProps() {
               “Imagine if a doctor can get all the information she needs about a patient in 2 minutes and then spend the next 13 minutes of a 15- minute office visit talking with the patient, instead of spending 13 minutes looking for information and 2 minutes talking with the patient.”
             </h2>
           </div>
-          <div className="h-auto grid grid-cols-2 order-1 md:order-2  scale-85 md:scale-100">
+          <div className="h-auto grid grid-cols-2 order-1 md:order-2  scale-75 md:scale-100">
             <Image
               src={"/image4.png"}
               alt="cheer image"
@@ -276,7 +276,7 @@ export default function getStaticProps() {
       </section>
       <section>
         <div className="flex justify-center mt-32">
-          <h1 className="font-Poppins text-[2em] text-center md:text-[40px]">
+          <h1 className="font-Poppins text-[1.3em] text-center md:text-[2em]">
             Apa <span className="text-[#307BC4] font-bold">pendapat</span>{" "}
             orang-orang tentang SEHA+
           </h1>
