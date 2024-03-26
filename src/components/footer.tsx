@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaTwitter, FaFacebook, FaLinkedin, FaInstagram } from "react-icons/fa";
 export default function Footer() {
   return (
@@ -20,8 +21,8 @@ export default function Footer() {
      <div className="grid grid-cols-2 md:grid-cols-4">
      <div className="flex flex-col space-y-2 md:space-y-5 px-5 mb-10">
         <h1 className="opacity-65 mb-2 " >Company</h1>
-        <a href="#" className="text-white hover:text-[#307BC4]">About Us</a>
-        <a href="#" className="text-white hover:text-[#307BC4]">Contact Us</a>
+        <Link href="/about" className="text-white hover:text-[#307BC4]">About Us</Link>
+        <Link href="/contact" className="text-white hover:text-[#307BC4]">Contact Us</Link>
         <a href="#" className="text-white hover:text-[#307BC4]">Careers</a>
         <a href="#" className="text-white hover:text-[#307BC4]">Press</a>
       </div>

@@ -120,7 +120,7 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
             Dengan fitur Rekam Medis Elektronik yang luas, kembangkan Layanan
             EMR Anda. Untuk fitur lebih lanjut hubungi kami
           </h2>
-          <div className="">
+          <div className="scale-75 md:scale-100">
             <div className="mt-8 flex flex-wrap md:grid md:grid-cols-3  justify-center items-center">
               {buttons.map((btn, idx) => (
                 <button

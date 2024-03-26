@@ -17,7 +17,7 @@ export default function getStaticProps() {
   return (
     <main>
          <Navbar darkMode={false} />
-      <section className="min-h-screen  md:px-24 mt-7 md:mt-52">
+      <section className="min-h-screen px-5 md:px-24 mt-7 md:mt-52">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -35,24 +35,24 @@ export default function getStaticProps() {
           Contact Us
           </h1>
         </div>
-        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[2em] md:text-[48px]">
+        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.2em] md:text-[1.5em] lg:text-[2em] ">
         Anda dapat menghubungi kami untuk informasi lebih lanjut
         </h1>
           {Contacts.map((contact, index) => (
             <a
-              className="rounded-3xl bg-[#307BC4] my-5 p-5 flex justify-between items-center  border-2"
+              className="rounded-3xl bg-[#307BC4] my-5 p-3 md:p-5 flex justify-between items-center  border-2"
               key={index}
               href={contact.url}
             >
               <div className="flex flex-col space-y-5 justify-between">
-                <h3 className="font-Poppins text-white font-medium text-[1em] md:text-[24px]">
+                <h3 className="font-Poppins text-white font-medium text-[0.8em] md:text-[1em]">
                   {contact.title}
                 </h3>
-                <h4 className="font-Poppins text-white text-[16px] font-thin">
+                <h4 className="font-Poppins text-white text-[0.8em] md:text-[1em] font-thin">
                   {contact.description}
                 </h4>
               </div>
-              <p className=" text-white right-0 font-semibold font-Poppins whitespace-nowrap">
+              <p className=" text-white right-0 font-semibold font-Poppins whitespace-nowrap text-[0.8em] md:text-[1em]">
                 Send Message
               </p>
             </a>

@@ -40,24 +40,24 @@ export default function getStaticProps() {
             Document
           </h1>
         </div>
-        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[48px]">
+        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.5em] md:text-[2em] lg:text-[2.5em]">
           Selengkapnya mengenai SEHA+
         </h1>
-        <div className="grid grid-cols-1  bg-[#F4F7FA] p-11 my-11 rounded-3xl">
+        <div className="grid grid-cols-1  bg-[#F4F7FA] p-6 md:p-11 my-11 rounded-3xl">
           {Documents.map((document, index) => (
             <div
-              className="rounded-3xl bg-white my-5 p-5 flex flex-col md:flex-row justify-between border-[#307BC4] border-2"
+              className="rounded-3xl bg-white my-5 p-3 md:p-5 flex flex-col md:flex-row justify-between border-[#307BC4] border-2"
               key={index}
             >
               <div className="flex flex-col space-y-5">
-                <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[24px]">
+                <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[1.1em] md:text-[1.7em] lg:text-[2.1em]">
                   {document.title}
                 </h3>
-                <h4 className="font-Poppins text-center md:text-left text-[#274760] text-[16px] font-thin">
+                <h4 className="font-Poppins text-center md:text-left text-[#274760] text-[0.7em] md:text-[1em] lg:text-[1.3em] font-thin">
                   {document.filename}
                 </h4>
               </div>
-              <a href={document.url} download={document.filename} className="bg-[#307BC4] text-white rounded-full font-medium font-Poppins p-3 m-5 text-center">
+              <a href={document.url} download={document.filename} className="bg-[#307BC4] hover:bg-[#568fc8] text-white rounded-full font-medium font-Poppins p-3 mt-5 text-center text-[0.7em] md:text-[1em] lg:text-[1.3em]">
                 Download
               </a>
             </div>

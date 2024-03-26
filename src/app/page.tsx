@@ -7,6 +7,7 @@ import Review from "@/components/review";
 import Stepper from "@/components/stepper";
 import { PhoneIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function getStaticProps() {
   const steps = [
@@ -19,7 +20,7 @@ export default function getStaticProps() {
     {
       label: "Tantangan dalam Layanan Kesehatan Indonesia",
       content:
-        "Keterbatasan akses ke layanan kesehatan berkualitas, waktu tunggu panjang, dan kurangnya transaparansi administrasi menjadi tantangan utama. Kesenjangan informasi dan tingginya jumlah penyakit kronis memerlukan kebutuhan akan pengawasan kesehatan secara proaktif",
+        "Keterbatasan akses ke layanan kesehatan berkualitas, waktu tunggu panjang, dan kurangnya transaparansi administrasi menjadi tantangan utama. Kesenjangan informasi dan tingginya jumlah penyakit kronis memerlukan kebutuhan akan pengawasan kesehatan secara proaktif. \n  “The information that they contain is often remarkably incomplete and inaccurate. Electronic records are very clunky to use, and most—an average of 80 percent—of each note is simply copied and pasted from a previous note.”",
       img: "/stepimage-2.png",
     },
     {
@@ -115,35 +116,35 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={true} />
-      <section className="bg-[url('/hero.jpeg')] bg-cover bg-center md:bg-cover">
+      <section className="bg-[url('/hero.jpeg')] bg-cover bg-right md:bg-cover">
         <div className=" bg-gradient-to-r from-[#3D5B73]  to-transparent z-10 text-white font-Poppins">
-          <div className="h-fit min-h-[90vh] grid md:grid-cols-2 p-7 md:p-14">
+          <div className="h-fit min-h-[50vh] md:min-h-[90vh] grid md:grid-cols-2 p-7 md:p-14">
             <div className="md:mt-16">
-              <h1 className=" font-bold text-[3em] mt-10">
+              <h1 className=" font-bold text-[2em] md:text-[3em] mt-10">
                 SEHA <span className="text-red-500  lg:break-before-auto">+</span>
                 <br></br> Now Simplified <br className="hidden lg:block"></br>  for <span className="text-[1.5em]">Everyone</span>{" "}
               </h1>
-              <h2 className="opacity-65 font-Poppins text-[1em] md:text-[1.2em] mt-5">
+              <h2 className="opacity-65 font-Poppins text-[1em] md:text-[1.2em] mt-5 md:block hidden">
                 SEHA+ adalah cara baru untuk mendapatkan rekam medis yang
                 efisien. Kami menawarkan alat serupa dengan yang disediakan oleh
                 klinik dan rumah sakit untuk uji coba gratis dan harga
                 didasarkan pada kesepakatan dan bukan jaringan rencana kesehatan
                 yang membatasi.
               </h2>
-              <button className="btn mt-16 md:mt-24 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full">
+              <Link href="/contact" className="btn mt-16 md:mt-24 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full w-fit">
                 <PhoneIcon className="h-5 w-5" />
                 <p className="mx-2">Contact Us</p>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
       </section>
      <CarouselComponent />
       <section className="flex flex-col justify-center items-center font-Poppins mt-11">
-        <h2 className="text-[#274760] text-[3em]  font-medium">
+        <h2 className="text-[#274760] text-[1.5em] md:text-[3em] font-medium">
           Perjalanan Kami
         </h2>
-        <h3 className="text-[#274760] text-[1.5em] text-center  font-light my-9">
+        <h3 className="text-[#274760] text-[1em] md:text-[1.5em] text-center  font-light my-9">
           Kami memulai dengan langkah awal menuju inovasi terbaru
         </h3>
       </section>
@@ -160,7 +161,7 @@ export default function getStaticProps() {
 <path d="M1.5 6.5C0.671573 6.5 0 7.17157 0 8C0 8.82843 0.671573 9.5 1.5 9.5V6.5ZM343.5 8C343.5 12.4183 347.082 16 351.5 16C355.918 16 359.5 12.4183 359.5 8C359.5 3.58172 355.918 0 351.5 0C347.082 0 343.5 3.58172 343.5 8ZM1.5 9.5H351.5V6.5H1.5V9.5Z" fill="#CFDEED"/>
 </svg>
 
-          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.3em] px-8 md:px-24  md:text-[3em] md:my-24">
+          <h2 className="my-10 font-Poppins text-center font-medium text-[#307BC4]  text-[1.3em] px-8 md:px-24  md:text-[2.5em] md:my-24">
             “ Menjadi Pilar Utama dalam Pengembangan Ekosistem <br></br> Layanan
             Kesehatan Berbasis Teknologi di Indonesia “
           </h2>
@@ -196,17 +197,17 @@ export default function getStaticProps() {
 
       </section>
       <section>
-        <div className=" flex justify-center flex-col items-center md:mt-11 mt-32 ">
+        <div className=" flex justify-center flex-col items-center md:mt-11 mt-32  p-5">
           <h1 className="my-10 text-[2em]  md:text-[2.5em] font-Poppins  text-[#274760] font-medium">
             Komitmen Kami
           </h1>
-          <h1 className=" text-[1.5em] font-Poppins font-light text-[#274760] text-center">
-            Kami berdedikasi untuk menyediakan layanan kesehatan yang
-            komprehensif dan andal bagi individu
+          <h1 className=" text-[1em] font-Poppins font-light text-[#274760] text-center">
+          The greatest opportunity offered by AI is not reducing errors or workloads, or even curing cancer: it is the opportunity to restore the precious and time-honored connection and trust—the human touch—between patients and doctors
+
           </h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center ">
-          <div className="h-auto relative text-center justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 mt-20  place-items-center">
+          <div className="h-auto relative text-center justify-center  scale-85 md:scale-100">
             <Image
               src={"/image1.jpg"}
               alt="stressout image"
@@ -230,22 +231,18 @@ export default function getStaticProps() {
             />
           </div>
           <div className="flex justify-center items-center px-12 md:px-24">
-            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] mt-10 md:p-24 md:mt-0 leading-loose">
-              “The information that they contain is often remarkably incomplete
-              and inaccurate. Electronic records are very clunky to use, and
-              most—an average of 80 percent—of each note is simply copied and
-              pasted from a previous note.”
+            <h2 className="font-Poppins text-[#274760] italic text-[1em] md:text-[1.5em] mt-10 md:p-24 md:mt-0 leading-loose">
+              “The rise of machines has to be accompanied by heightened humaneness—with more time together, compassion, and tenderness—to make the “care” in healthcare real. To restore and promote care. Period.”
             </h2>
           </div>
         </div>
         <div className="md:grid flex flex-col md:grid-cols-2 p-5 md:p-10 mt-20  place-items-center">
           <div className="flex justify-center items-center px-11 order-last md:order-1">
-            <h2 className="font-Poppins text-[#274760] italic text-[1.5em] leading-loose md:p-24  mt-11">
-              “Software companies use file formats that do not work on
-              competitors’ software”
+            <h2 className="font-Poppins text-[#274760] italic text-[1em] md:text-[1.5em] leading-loose md:p-24  mt-11">
+              “Imagine if a doctor can get all the information she needs about a patient in 2 minutes and then spend the next 13 minutes of a 15- minute office visit talking with the patient, instead of spending 13 minutes looking for information and 2 minutes talking with the patient.”
             </h2>
           </div>
-          <div className="h-auto grid grid-cols-2 order-1 md:order-2">
+          <div className="h-auto grid grid-cols-2 order-1 md:order-2  scale-85 md:scale-100">
             <Image
               src={"/image4.png"}
               alt="cheer image"

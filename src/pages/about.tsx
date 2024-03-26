@@ -5,36 +5,7 @@ import Image from "next/image";
 export default function getStaticProps() {
   const Members = [
     {
-      name: "dr. PURWOKO, Sp. An, KAKV, KAO",
-      role: "Komisaris",
-      image: "/dokter_purwoko.jpeg",
-    },
-    {
-      name: "Gunawan Wibisono, S. Ked",
-      role: "CEO",
-      image: "/gunawan_wibisono.jpeg",
-    },
-    {
-      name: "Muhammad Fadhil Abdul B, S. T",
-      role: "COO",
-      image: "/muhammad_fadhil.jpeg",
-    },
-    {
-      name: "dr. PURWOKO, Sp. An, KAKV, KAO",
-      role: "Komisaris",
-      image: "/dokter_purwoko.jpeg",
-    },
-    {
-      name: "Gunawan Wibisono, S. Ked",
-      role: "CEO",
-      image: "/gunawan_wibisono.jpeg",
-    },
-    {
-      name: "Muhammad Fadhil Abdul B, S. T",
-      role: "COO",
-      image: "/muhammad_fadhil.jpeg",
-    }, {
-      name: "dr. PURWOKO, Sp. An, KAKV, KAO",
+      name: "dr. Purwoko, Sp. An, KAKV, KAO",
       role: "Komisaris",
       image: "/dokter_purwoko.jpeg",
     },
@@ -76,11 +47,11 @@ export default function getStaticProps() {
         <div className="grid grid-cols-1 md:grid-cols-2 my-24">
           <Image src={"/3doctors.avif"} alt="phone" className="w-" width={500} height={350} />
           <div>
-            <h2 className="font-Poppins font-medium text-[#274760] text-[24px] mt-11 md:mt-0">
+            <h2 className="font-Poppins font-medium text-[#274760] text-[1em] md:text-[2em] mt-11 md:mt-0">
               Mengembangkan diagnosis yang akurat melalui prinsip kepedulian:
               Mencapai Keselarasan di Era Peningkatan Teknologi
             </h2>
-            <h3 className="mt-11 font-Poppins font-light text-[#274760] text[16px]">
+            <h3 className="mt-11 font-Poppins font-light text-[#274760] text-[0.9em] md:text-[1.3em]">
               “The rise of machines has to be accompanied by heightened
               humaneness—with more time together, compassion, and tenderness—to
               make the “care” in healthcare real. To restore and promote care”
@@ -91,11 +62,11 @@ export default function getStaticProps() {
       <section className="bg-[#F4F7FA]">
         <div className="flex flex-col md:grid md:grid-cols-2 p-7 md:p-10 ">
           <div className="order-2 md:order-1 flex flex-col justify-start items-center px-6 md:px-11">
-            <h2 className="order-1 font-Poppins text-[#274760] text-[1.5em] md:text-[24px] font-medium mt-7 md:mt-0">
+            <h2 className="order-1 font-Poppins text-[#274760] text-[1em] md:text-[2em] font-medium mt-7 md:mt-0">
               Mempercepat Pencarian Informasi untuk Meningkatkan Perhatian
               Kesehatan Pasien: Menuju Interaksi Dokter-Pasien yang Lebih Baik
             </h2>
-            <h3 className="order-3 font-Poppins text-[#274768] text-[16px] mt-11">
+            <h3 className="order-3 font-Poppins text-[#274768] text-[0.9em] md:text-[1.3em] font-thin mt-11">
               We combine Expertise to shape the future of digital healthcare.
               Our platform offers instant access to quality healthcare, expert
               consultations, and innovative health solutions. We are committed
@@ -137,30 +108,32 @@ export default function getStaticProps() {
         </div>
       </section>
       <section>
-        <div className="flex flex-col justify-center items-center">
-          <h1 className="my-10  text-[40px] font-Poppins">Tim Kami</h1>
-          <h2 className=" font-thin font-Poppins text-center  text-[#274760] text-[1em] md:text-[20px]">
+        <div className="flex flex-col justify-center items-center p-5">
+          <h1 className="my-10  text-[1.2em] md:text-[1.5em] lg:text-[2em] font-Poppins">Tim Kami</h1>
+          <h2 className=" font-thin font-Poppins text-center  text-[#274760] text-[0.9em] md:text-[1em] lg:text-[1.5em]">
             Tim kami yang terdiri orang-orang yang sangat terampil yang
-            berdedikasi untuk memberikan <br></br>layanan kesehatan yang luar
+            berdedikasi untuk memberikan  <br className="hidden md:block"></br> layanan kesehatan yang luar
             biasa kepada pasien
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-4 md:p-24 p-10">
+        <div className={`grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 p-24 `}>
           {Members.map((member, index) => (
-            <div className="flex flex-col justify-center items-center md:items-start space-y-0 md:space-y-5  mt-7" key={index}>
+            <div className="flex flex-col justify-center items-center space-y-0 md:space-y-5 mt-11  self-center" key={index}>
               <Image
                 src={member.image}
                 alt="team-member"
                 width={100}
                 height={350}
-                className="rounded-xl object-cover h-55 md:h-64  w-44 "
+                className="rounded-xl object-cover h-55 md:h-64  w-44 mb-5"
               />
-              <h3 className="font-Poppins font-medium text-[20px] mt-3">
+              <h3 className="font-Poppins font-medium text-[0.7em] md:text-[0.8em] lg:text-[0.9em] whitespace-nowrap text-ellipsis">
                 {member.name}
               </h3>
-              <h4 className="font-Poppins font-thin text[-[14px]">
+              <div className="">
+              <h4 className="font-Poppins font-thin text-[0.7em] md:text-[0.8em] lg:text-[0.9em]  whitespace-nowrap text-ellipsis">
                 {member.role}
               </h4>
+                </div>
             </div>
           ))}
         </div>

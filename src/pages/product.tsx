@@ -3,6 +3,7 @@ import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
 import { CheckIcon, PhoneIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
+import Link from "next/link";
 import { DeviceFrameset } from "react-device-frameset";
 import "react-device-frameset/styles/marvel-devices.css";
 
@@ -41,7 +42,7 @@ export default function getStaticProps() {
         <div className="">
           <div className="md:h-screen grid grid-cols-1 md:grid-cols-2 p-12 md:p-28">
             <div className="flex flex-col justify-center items-center">
-              <h1 className=" font-medium text-[3em] md:text-[5vw] text-[#274760] leading-snug ">
+              <h1 className=" font-medium text-[2.5em] md:text-[5vw] text-[#274760] leading-snug ">
                 Optimalkan Layanan Kesehatan Anda dengan SEHA+
               </h1>
               <h2 className="font-thin text-[1.5em] text-[#274760] mt-11">
@@ -60,12 +61,12 @@ export default function getStaticProps() {
         </div>
       </section>
       <section>
-        <div className="flex flex-col justify-center items-center">
-          <h1 className="my-10 text-center  text-[40px] font-Poppins">
+        <div className="flex flex-col justify-center items-center mt-11 px-5">
+          <h1 className="my-10 text-center  text-[1.5em] md:text-[3em] font-Poppins">
             Ragam <span className=" font-bold text-[#307BC4]">Produk</span> yang
             optimal
           </h1>
-          <h2 className="my-7 md:my-10 font-thin font-Poppins text-center  text-[#274760] text-[20px]">
+          <h2 className="my-7 md:my-10 font-thin font-Poppins text-center  text-[#274760] text-[1em] md:text[1.5em]">
             Dengan aplikasi Seha, Anda dapat mempermudah pelayanan kesehatan
             tanpa kendala.
           </h2>
@@ -75,7 +76,7 @@ export default function getStaticProps() {
       <section>
         <div className="grid grid-cols-1 md:grid-cols-2 p-5 md:p-5">
           <div className="flex flex-col md:flex-row justify-center items-center md:items-start px-5 space-x-5 md:px-16  md:-space-x-14  md:-ml-24">
-          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-6 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
          <iframe src="/index.html" width="100%" height="100%" />
@@ -84,7 +85,7 @@ export default function getStaticProps() {
          </div>
             <div>
               <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
-                AtenatalCare
+              AntenatalCare
               </h1>
               <h2 className="font-thin text-[16px] text-[#274760] mt-5">
                 AntenatalCare, aplikasi inovatif SEHA+, menyediakan perawatan
@@ -98,7 +99,7 @@ export default function getStaticProps() {
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-center items-center md:items-start  px-5 space-x-5 md:px-16 md:-space-x-14 md:-ml-24">
-          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-14 md:-ml-0">
+          <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-6 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
             <Image src={"/seha+mockup.jpg"} alt="mockup web" width={500} height={500} className="object-cover w-full"/>
@@ -125,56 +126,56 @@ export default function getStaticProps() {
             alt="doctor image"
             width={500}
             height={500}
-            className="order-last md:order-1 w-full"
+            className="order-last md:order-1 w-[70vw] md:w-auto"
           />
           <div className="order-1 md:order-last ml-5">
-            <h1 className="font-Poppins font-medium text-[#274760] text-[2em] md:text-[36px]">
+            <h1 className="font-Poppins font-medium text-[#274760] text-[1.5em] md:text-[2em]">
               Untuk Demo Gratis <br></br>Segera Hubungi Kami
             </h1>
-            <h2 className="font-Poppins font-light text-[#274760] text-[20px] my-11">
+            <h2 className="font-Poppins font-light text-[#274760] text-[1em] md:text-[1.5em] my-11">
               Kami berbagi strategi dan tren terbaru untuk meningkatkan
               perawatan kesehatan Anda, menjaga permintaan tetap tinggi.
             </h2>
-            <div className="flex space-x-5 items-center my-5">
-              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
+            <div className="flex space-x-5 items-center my-5 ">
+              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1 scale-75 md:scale-100">
                 <CheckIcon className="h-7 w-7 text-white " />
               </div>
 
-              <p className="font-Poppins font-medium text-[20px]">Adaptif</p>
+              <p className="font-Poppins font-medium text-[1em] md:-[1.5em]">Adaptif</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
-              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
+              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1 scale-75 md:scale-100">
                 <CheckIcon className="h-7 w-7 text-white " />
               </div>
-              <p className="font-Poppins font-medium text-[20px]">Responsif</p>
+              <p className="font-Poppins font-medium text-[1em] md:-[1.5em]">Responsif</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
-              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
+              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1 scale-75 md:scale-100">
                 <CheckIcon className="h-7 w-7 text-white " />
               </div>
-              <p className="font-Poppins font-medium text-[20px]">Mudah</p>
+              <p className="font-Poppins font-medium text-[1em] md:-[1.5em]">Mudah</p>
             </div>
             <div className="flex space-x-5 items-center my-5">
-              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1">
+              <div className="h-15 p-15 bg-[#307BC4] rounded-full p-1 scale-75 md:scale-100">
                 <CheckIcon className="h-7 w-7 text-white " />
               </div>
-              <p className="font-Poppins font-medium text-[20px]">Efisien</p>
+              <p className="font-Poppins font-medium text-[1em] md:-[1.5em]">Efisien</p>
             </div>
           </div>
         </div>
         <section className="h-[70vh]  bg-[url('/bg-typing.png')] bg-cover bg-center">
           <div className="h-full bg-[#161C2D] bg-opacity-45 z-10 text-white font-Poppins flex flex-col justify-center items-center p-7">
-            <h1 className="font-Poppins font-medium text-[2em] md:text-[36px]">
+            <h1 className="font-Poppins font-medium text-[1.5em] md:text-[2em]">
               Punya Pertanyaan? Kami siap membantu 24 jam
             </h1>
-            <h2 className="font-Poppins font-light opacity-65 text-[1.2em] my-5">
+            <h2 className="font-Poppins font-light opacity-65 text-[0.9em] md:text-[1.5em] my-5">
               With the Seha app, you can make it easier by streamlining health
               services without trouble
             </h2>
-            <button className="btn mt-4 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full">
+            <Link href="/contact" className="btn mt-4 flex justify-items-center items-center bg-gradient-to-r from-[#274760] to-[#307BC4] px-5 py-3 rounded-full w-fit">
               <PhoneIcon className="h-5 w-5" />
               <p className="mx-2">Contact Us</p>
-            </button>
+            </Link>
           </div>
         </section>
       </section>
