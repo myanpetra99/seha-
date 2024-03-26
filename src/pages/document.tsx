@@ -22,7 +22,7 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={false} />
-      <section className="min-h-screen md:px-24 mt-7 md:mt-52">
+      <section className="min-h-screen md:px-24 mt-7 md:mt-44">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -50,14 +50,14 @@ export default function getStaticProps() {
               key={index}
             >
               <div className="flex flex-col space-y-5">
-                <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[1.1em] md:text-[1.7em] lg:text-[2.1em]">
+                <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[1.1em] md:text-[1.3em]">
                   {document.title}
                 </h3>
-                <h4 className="font-Poppins text-center md:text-left text-[#274760] text-[0.7em] md:text-[1em] lg:text-[1.3em] font-thin">
+                <h4 className="font-Poppins text-center md:text-left text-[#274760] text-[0.7em] md:text-[1em]  font-thin">
                   {document.filename}
                 </h4>
               </div>
-              <a href={document.url} download={document.filename} className="bg-[#307BC4] hover:bg-[#568fc8] text-white rounded-full font-medium font-Poppins p-3 mt-5 text-center text-[0.7em] md:text-[1em] lg:text-[1.3em]">
+              <a href={document.url} download={document.filename} className="bg-[#307BC4] hover:bg-[#568fc8] text-white rounded-full font-medium font-Poppins p-3 mt-5 text-center text-[0.7em] md:text-[1em] flex justify-center items-center">
                 Download
               </a>
             </div>
