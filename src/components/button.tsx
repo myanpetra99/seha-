@@ -99,9 +99,9 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
     : "/laptop_mock.png";
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 -mt-44 md:px-20 mb-11">
-      <div className="flex justify-center items-center px-16 space-x-4">
-      <div className=" scale-[0.3] md:scale-50  md:-ml-0  -mb-52 md:-mb-0  h-full ">
+    <div className="grid grid-cols-1 lg:grid-cols-2 -mt-44 md:px-24 mb-11">
+      <div className="flex justify-center items-center ">
+      <div className=" scale-[0.3] md:scale-[0.4] lg:scale-[0.5]  md:-ml-0  -mb-52 md:-mb-0 ">
          <DeviceFrameset device="MacBook Pro" color="black" >
          <div className="overflow-auto h-full w-full relative">
             <Image src={displaySrc} alt="mockup web" width={500} height={500} className=" object-cover w-full"/>
@@ -110,7 +110,7 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
          </div>
       </div>
 
-      <div className="flex justify-center items-center px-11 md:px-16 space-y-4 ">
+      <div className="flex justify-center items-center px-11 md:px-11 space-y-4 md:-mt-44 lg:-mt-0 ml-10">
         <div>
           <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
             Electronic Medical Record
@@ -120,12 +120,12 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
             Dengan fitur Rekam Medis Elektronik yang luas, kembangkan Layanan
             EMR Anda. Untuk fitur lebih lanjut hubungi kami
           </h2>
-          <div className="scale-75 md:scale-100">
-            <div className="mt-8 flex flex-wrap md:grid md:grid-cols-3  justify-center items-center">
+          <div className="">
+            <div className="mt-8 flex flex-wrap md:grid auto-cols-auto md:grid-cols-2  justify-center items-center">
               {buttons.map((btn, idx) => (
                 <button
                   key={idx}
-                  className={`flex whitespace-nowrap min-w-fit border-2 border-solid px-2 py-2 rounded-full items-center justify-center space-x-2 m-1 ${
+                  className={`flex whitespace-nowrap min-w-fit border-2  border-solid px-2 py-2 rounded-full items-center justify-center space-x-2 m-1 ${
                     selectedOption === idx.toString()
                       ? "bg-[#307BC4] text-white border-white"
                       : "bg-white text-[#307BC4] border-[#307BC4]"

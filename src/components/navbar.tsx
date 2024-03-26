@@ -175,13 +175,13 @@
             </div>
           </section>
 
-          <ul className="DESKTOP-MENU hidden mx-11 space-x-8 md:flex justify-end">
+          <ul className="DESKTOP-MENU hidden mx-11 space-x-8 md:flex justify-start">
           {
               menu.map((item, index) => (
                 
                 darkMode? (
                   
-                  <Link key={index} href={item.url} className={`text-white ${pathname == item.url? "underline underline-offset-8 decoration-sky-500 decoration-4": ""}`}>
+                  <Link key={index} href={item.url} className={`text-white ${pathname == item.url? "underline underline-offset-8 decoration-sky-500 decoration-4 ": ""}`}>
                   {item.title}
               </Link>
                 ) : (

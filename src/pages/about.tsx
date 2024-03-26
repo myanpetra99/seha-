@@ -23,7 +23,7 @@ export default function getStaticProps() {
   return (
     <main>
  <Navbar darkMode={false} />
-      <section className=" px-11 md:px-24 mt-7 md:mt-52">
+      <section className=" px-10 md:px-24 mt-7 md:mt-52">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -37,21 +37,21 @@ export default function getStaticProps() {
               fill="#307BC4"
             />
           </svg>
-          <h1 className=" font-Poppins font-medium text-[24px] text-[#307BC4]">
+          <h1 className=" font-Poppins font-medium whitespace-nowrap text-[1.5em] lg:text-[3em] text-[#307BC4]">
             About Us
           </h1>
         </div>
-        <h1 className="mt-11 font-Poppins text-[#274760] font-semibold text-center text-[1.8em] md:text-[48px]">
+        <h1 className="mt-11 font-Poppins text-[#274760] font-semibold text-center text-[1.4em] md:text-[2.2em]">
           We are here to help the patient to get their accuracy of diagnoses
         </h1>
-        <div className="grid grid-cols-1 md:grid-cols-2 my-24">
-          <Image src={"/3doctors.avif"} alt="phone" className="w-" width={500} height={350} />
+        <div className="grid grid-cols-1 md:grid-cols-2 my-24 space-x-0 md:space-x-5 justify-center">
+          <Image src={"/3doctors.avif"} alt="phone" className="w-full md:w-[40vw] lg:w-[40em] scale-75 md:scale-100" width={500} height={350} />
           <div>
-            <h2 className="font-Poppins font-medium text-[#274760] text-[1em] md:text-[2em] mt-11 md:mt-0">
+            <h2 className="font-Poppins font-medium text-[#274760] text-[1.5em] md:text-[1.5em] lg:text-[1.7em] mt-5 md:mt-0">
               Mengembangkan diagnosis yang akurat melalui prinsip kepedulian:
               Mencapai Keselarasan di Era Peningkatan Teknologi
             </h2>
-            <h3 className="mt-11 font-Poppins font-light text-[#274760] text-[0.9em] md:text-[1.3em]">
+            <h3 className="mt-11 font-Poppins font-light text-[#274760] text-[1em] md:text-[1.8vw] lg:text-[1.2em]">
               “The rise of machines has to be accompanied by heightened
               humaneness—with more time together, compassion, and tenderness—to
               make the “care” in healthcare real. To restore and promote care”
@@ -59,14 +59,14 @@ export default function getStaticProps() {
           </div>
         </div>
       </section>
-      <section className="bg-[#F4F7FA]">
+      <section className="bg-[#F4F7FA] p-5 md:px-11 lg:px-24 mt-7 md:mt-[1vw]">
         <div className="flex flex-col md:grid md:grid-cols-2 p-7 md:p-10 ">
-          <div className="order-2 md:order-1 flex flex-col justify-start items-center px-6 md:px-11">
-            <h2 className="order-1 font-Poppins text-[#274760] text-[1em] md:text-[2em] font-medium mt-7 md:mt-0">
+          <div className="order-2 md:order-1 flex flex-col justify-start items-center  md:px-11">
+            <h2 className="order-1 font-Poppins text-[#274760] text-[1.5em] md:text-[2.5vw] lg:text-[1.5em] font-medium mt-7 md:mt-0">
               Mempercepat Pencarian Informasi untuk Meningkatkan Perhatian
               Kesehatan Pasien: Menuju Interaksi Dokter-Pasien yang Lebih Baik
             </h2>
-            <h3 className="order-3 font-Poppins text-[#274768] text-[0.9em] md:text-[1.3em] font-thin mt-11">
+            <h3 className="order-3 font-Poppins text-[#274768] text-[1em] md:text-[1.8vw] lg:text-[1.1em] font-thin mt-5">
               We combine Expertise to shape the future of digital healthcare.
               Our platform offers instant access to quality healthcare, expert
               consultations, and innovative health solutions. We are committed
@@ -75,34 +75,34 @@ export default function getStaticProps() {
               community.
             </h3>
           </div>
-          <div className="h-auto grid grid-cols-2 order-1 md:order-2 px-10">
+          <div className=" grid grid-cols-2 order-1 md:order-2 scale-75">
             <Image
               src={"/doctor-1.avif"}
-              alt="cheer image"
+              alt="2 doctor"
               height={350}
               width={350}
-              className="rounded-xl  z-1  mb-5 "
+              className="rounded-xl relative  mb-5  w-full h-full object-cover self-end"
             />
             <Image
               src={"/doctor-2.avif"}
-              alt="cheer image"
+              alt="5 doctor"
               height={350}
               width={350}
-              className="rounded-xl  z-1  mt-5 ml-5"
+              className="rounded-xl  relative  mb-5 w-full h-full ml-5  object-cover"
             />
             <Image
               src={"/doctor-3.avif"}
-              alt="cheer image"
+              alt="Research doctor"
               height={350}
               width={350}
-              className="rounded-xl  z-1 mb-5"
+              className="rounded-xl relative  w-full h-full object-cover  mb-5 m"
             />
             <Image
               src={"/doctor-4.avif"}
-              alt="cheer image"
-              height={350}
-              width={350}
-              className="rounded-xl  z-1   object-cover h-32 md:h-64 mt-5 ml-5"
+              alt="planning"
+              height={500}
+              width={500}
+              className="rounded-xl    object-cover pl-0 w-full h-full ml-5  mt-5 "
             />
           </div>
         </div>
@@ -116,21 +116,21 @@ export default function getStaticProps() {
             biasa kepada pasien
           </h2>
         </div>
-        <div className={`grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 p-24 `}>
+        <div className={`grid grid-cols-1 md:grid-cols-3 md:px-24 md:mb-24 `}>
           {Members.map((member, index) => (
-            <div className="flex flex-col justify-center items-center space-y-0 md:space-y-5 mt-11  self-center" key={index}>
+            <div className="flex flex-col justify-center items-center space-y-0 md:space-y-5 mt-5 md:mt-11  self-center" key={index}>
               <Image
                 src={member.image}
                 alt="team-member"
                 width={100}
                 height={350}
-                className="rounded-xl object-cover h-55 md:h-64  w-44 mb-5"
+                className="rounded-xl object-cover h-55 md:h-60 lg:h-96  w-44 lg:w-72  mb-5"
               />
-              <h3 className="font-Poppins font-medium text-[0.7em] md:text-[0.8em] lg:text-[0.9em] whitespace-nowrap text-ellipsis">
+              <h3 className="font-Poppins font-medium text-[0.7em] md:text-[1.5vw] lg:text-[1.4vw] whitespace-nowrap text-ellipsis">
                 {member.name}
               </h3>
               <div className="">
-              <h4 className="font-Poppins font-thin text-[0.7em] md:text-[0.8em] lg:text-[0.9em]  whitespace-nowrap text-ellipsis">
+              <h4 className="font-Poppins font-thin text-[0.7em] md:text-[1.5vw] lg:text-[1.5vw]   whitespace-nowrap text-ellipsis">
                 {member.role}
               </h4>
                 </div>

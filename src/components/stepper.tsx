@@ -35,14 +35,14 @@ export default function Stepper({ steps }: StepperProps) {
             >
               <div>
                 <div
-                  className={`flex items-center justify-center h-5 w-5 md:h-12 md:w-12 rounded-full z-10 relative transition duration-500 ${
+                  className={`flex items-center justify-center h-5 w-5 md:h-[2.5vw] md:w-[2.5vw] rounded-full z-10 relative transition duration-500 ${
                     index <= currentStep
                       ? "bg-[#307BC4] text-white"
                       : "bg-[#CFDEED]"
                   }`}
                 >
                   <p
-                    className={`text-center font-Poppins text-balance mt-28 md:mt-48 text-[11px] md:text-[1.1em] ${
+                    className={`text-center font-Poppins text-balance mt-40 md:mt-48 text-[0.9em] md:text-[1.1em] ${
                       index == currentStep ? "text-black" : "text-[#CFDEED]"
                     }`}
                   >
@@ -52,7 +52,7 @@ export default function Stepper({ steps }: StepperProps) {
               </div>
               {index !== steps.length - 1 && (
                 <div
-                  className={`h-1 md:h-5 w-full transition duration-500 rounded-full -mx-5 relative z-0 ${
+                  className={`h-1 md:h-[1vw]  w-full transition duration-500 rounded-full -mx-5 relative z-0 ${
                     index < currentStep ? "bg-[#307BC4]" : "bg-[#CFDEED]"
                   }`}
                 ></div>
@@ -62,9 +62,9 @@ export default function Stepper({ steps }: StepperProps) {
         })}
       </div>
 
-      <div className="flex flex-col md:flex-row border-2 items-center border-[#307BC4] p-5 md:p-16 rounded-3xl mt-24 md:mt-44">
-      <Image src={steps[currentStep].img} alt="image"  width={400} height={400} className="rounded-xl transition duration-500"/>
-      <h2 className="md:ml-16 mt-5 md:mt-0 transition duration-500 font-Poppins text-[#274760] text-[0.8em] md:text-[1.1em] leading-relaxed">{steps[currentStep].content}</h2>
+      <div className="flex flex-col md:flex-row border-2 items-center border-[#307BC4] p-5 md:p-16 rounded-3xl mt-44 md:mt-44">
+      <Image src={steps[currentStep].img} alt="image"  width={400} height={400} className="rounded-xl transition duration-500 md:w-[30vw] w-[40vw]"/>
+      <h2 className="md:ml-16 mt-5 md:mt-0 transition duration-500 font-Poppins text-[#274760] text-[0.9em] md:text-[1.5vw] leading-relaxed">{steps[currentStep].content}</h2>
       </div>
     </div>
   );

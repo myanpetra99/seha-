@@ -22,7 +22,7 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={false} />
-      <section className="min-h-screen md:px-24 mt-7 md:mt-44">
+      <section className="min-h-[50vh] md:px-24 mt-7 md:mt-44">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -46,10 +46,10 @@ export default function getStaticProps() {
         <div className="grid grid-cols-1  bg-[#F4F7FA] p-6 md:p-11 my-11 rounded-3xl">
           {Documents.map((document, index) => (
             <div
-              className="rounded-3xl bg-white my-5 p-3 md:p-5 flex flex-col md:flex-row justify-between border-[#307BC4] border-2"
+              className="rounded-3xl bg-white my-5 p-3 md:p-5 flex flex-col md:flex-row justify-between md:items-center border-[#307BC4] border-2"
               key={index}
             >
-              <div className="flex flex-col space-y-5">
+              <div className="flex flex-col space-y-5 ">
                 <h3 className="font-Poppins text-center md:text-left text-[#274760] font-medium text-[1.1em] md:text-[1.3em]">
                   {document.title}
                 </h3>
@@ -57,7 +57,7 @@ export default function getStaticProps() {
                   {document.filename}
                 </h4>
               </div>
-              <a href={document.url} download={document.filename} className="bg-[#307BC4] hover:bg-[#568fc8] text-white rounded-full font-medium font-Poppins p-3 mt-5 text-center text-[0.7em] md:text-[1em] flex justify-center items-center">
+              <a href={document.url} download={document.filename} className="bg-[#307BC4] hover:bg-[#568fc8] text-white rounded-full font-medium mt-5 md:mt-0 font-Poppins p-3 h-fit text-center text-[0.7em] md:text-[1em] flex justify-center items-center">
                 Download
               </a>
             </div>
