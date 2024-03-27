@@ -75,8 +75,8 @@ export default function getStaticProps() {
 
       <section>
         <div className="grid grid-cols-1 md:auto-cols-auto lg:grid-cols-2 p-5 md:pl-28">
-          <div className="flex flex-col md:flex-row justify-center items-center md:items-start px-5 space-x-5 md:px-16  md:-space-x-14  md:-ml-44">
-          <div className="scale-50 md:scale-50 w-[50vw] -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-6 md:-ml-0">
+        <div className="flex flex-col md:flex-row justify-center items-center md:items-start  px-5 space-x-5 md:px-16 md:-space-x-14  md:-ml-44">
+        <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-6 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
          <iframe src="/index.html" width="100%" height="100%" />
@@ -165,10 +165,10 @@ export default function getStaticProps() {
         </div>
         <section className="h-[70vh]  bg-[url('/bg-typing.png')] bg-cover bg-center">
           <div className="h-full bg-[#161C2D] bg-opacity-45 z-10 text-white font-Poppins flex flex-col justify-center items-center p-7">
-            <h1 className="font-Poppins font-medium text-[2em] md:text-[2em] text-center md:text-left">
+            <h1 className="font-Poppins font-medium text-[1.2em] md:text-[2em] text-center md:text-left">
               Punya Pertanyaan? Kami siap membantu 24 jam
             </h1>
-            <h2 className="font-Poppins font-light opacity-65 text-[1.5em] md:text-[1.5em] my-5 text-center md:text-left">
+            <h2 className="font-Poppins font-light opacity-65 text-[1em] md:text-[1.5em] my-5 text-center md:text-left">
               With the Seha app, you can make it easier by streamlining health
               services without trouble
             </h2>

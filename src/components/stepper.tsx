@@ -42,11 +42,11 @@ export default function Stepper({ steps }: StepperProps) {
                   }`}
                 >
                   <p
-                    className={`text-center font-Poppins text-balance mt-40 md:mt-48 text-[0.9em] md:text-[1.1em] ${
-                      index == currentStep ? "text-black" : "text-[#CFDEED]"
+                    className={`text-center font-Poppins text-balance mt-[30vw] md:mt-52 text-[2.5vw] md:text-[1.1em] ${
+                      index == currentStep ? "text-[#092949]" : "text-[#CFDEED]"
                     }`}
                   >
-                    {step.label}
+                    {step.label} {step.label.split(" ").length < 5 ? <><br></br> <br></br> <br></br> </> : null}
                   </p>
                 </div>
               </div>
@@ -62,7 +62,7 @@ export default function Stepper({ steps }: StepperProps) {
         })}
       </div>
 
-      <div className="flex flex-col md:flex-row border-2 items-center border-[#307BC4] p-5 md:p-16 rounded-3xl mt-44 md:mt-44">
+      <div className="flex flex-col md:flex-row border-2 items-center border-[#307BC4] p-5 md:p-16 rounded-3xl mt-44 md:mt-56">
       <Image src={steps[currentStep].img} alt="image"  width={400} height={400} className="rounded-xl transition duration-500 md:w-[30vw] w-[40vw]"/>
       <h2 className="md:ml-16 mt-5 md:mt-0 transition duration-500 font-Poppins text-[#274760] text-[0.9em] md:text-[1.5vw] leading-relaxed">{steps[currentStep].content}</h2>
       </div>

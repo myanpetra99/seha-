@@ -47,11 +47,11 @@ export default function getStaticProps() {
         <div className="grid grid-cols-1 md:grid-cols-2 my-24 space-x-0 md:space-x-5 justify-center">
           <Image src={"/3doctors.avif"} alt="phone" className="w-full md:w-[40vw] lg:w-[40em] scale-75 md:scale-100" width={500} height={350} />
           <div>
-            <h2 className="font-Poppins font-medium text-[#274760] text-[1.5em] md:text-[1.5em] lg:text-[1.7em] mt-5 md:mt-0">
+            <h2 className="font-Poppins font-medium text-[#274760] text-[1.2em] md:text-[1.5em] lg:text-[1.7em] mt-5 md:mt-0">
               Mengembangkan diagnosis yang akurat melalui prinsip kepedulian:
               Mencapai Keselarasan di Era Peningkatan Teknologi
             </h2>
-            <h3 className="mt-11 font-Poppins font-light text-[#274760] text-[1em] md:text-[1.8vw] lg:text-[1.2em]">
+            <h3 className="mt-11 font-Poppins font-light text-[#274760] text-[0.9em] md:text-[1.8vw] lg:text-[1.2em]">
               “The rise of machines has to be accompanied by heightened
               humaneness—with more time together, compassion, and tenderness—to
               make the “care” in healthcare real. To restore and promote care”
@@ -59,14 +59,14 @@ export default function getStaticProps() {
           </div>
         </div>
       </section>
-      <section className="bg-[#F4F7FA] p-5 md:px-11 lg:px-24 mt-7 md:mt-[1vw]">
-        <div className="flex flex-col md:grid md:grid-cols-2 p-7 md:p-10 ">
+      <section className="bg-[#F4F7FA] p-11 md:px-11 lg:px-24 mt-7 md:mt-[1vw]">
+        <div className="grid grid-cols-1 md:grid-cols-2 my-24 space-x-0 md:space-x-5 justify-center">
           <div className="order-2 md:order-1 flex flex-col justify-start items-center  md:px-11">
-            <h2 className="order-1 font-Poppins text-[#274760] text-[1.5em] md:text-[2.5vw] lg:text-[1.5em] font-medium mt-7 md:mt-0">
+            <h2 className="order-1 font-Poppins text-[#274760] text-[1.2em] md:text-[2.5vw] lg:text-[1.5em] font-medium mt-7 md:mt-0">
               Mempercepat Pencarian Informasi untuk Meningkatkan Perhatian
               Kesehatan Pasien: Menuju Interaksi Dokter-Pasien yang Lebih Baik
             </h2>
-            <h3 className="order-3 font-Poppins text-[#274768] text-[1em] md:text-[1.8vw] lg:text-[1.1em] font-thin mt-5">
+            <h3 className="order-3 font-Poppins text-[#274768] text-[0.9em] md:text-[1.8vw] lg:text-[1.1em] font-thin mt-5">
               We combine Expertise to shape the future of digital healthcare.
               Our platform offers instant access to quality healthcare, expert
               consultations, and innovative health solutions. We are committed

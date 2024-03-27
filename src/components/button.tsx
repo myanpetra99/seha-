@@ -110,7 +110,7 @@ export default function RadioButtonGroup({ buttons }: RadioButtonProps) {
          </div>
       </div>
 
-      <div className="flex justify-center items-center px-11 md:px-11 space-y-4 md:-mt-44 lg:-mt-0 ml-10">
+      <div className="flex justify-center items-center px-11 md:px-11 space-y-4 md:-mt-44 lg:-mt-0 md:ml-10">
         <div>
           <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
             Electronic Medical Record

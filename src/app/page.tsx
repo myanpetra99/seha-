@@ -120,7 +120,7 @@ export default function getStaticProps() {
         <div className=" bg-gradient-to-r from-[#3D5B73]  to-transparent z-10 text-white font-Poppins">
           <div className="h-fit min-h-[50vh] md:min-h-[90vh] grid md:grid-cols-2 p-7 md:p-14">
             <div className="md:mt-16">
-              <h1 className=" font-bold text-[8vw] md:text-[5em] mt-10">
+              <h1 className=" font-bold text-[7.5vw] md:text-[3em] mt-10">
                 SEHA <span className="text-red-500  lg:break-before-auto">+</span>
                 <br></br> Now Simplified <br className="hidden lg:block"></br>  for <span className="text-[1.5em]">Everyone</span>{" "}
               </h1>
@@ -275,7 +275,7 @@ export default function getStaticProps() {
         </div>
       </section>
       <section>
-        <div className="flex justify-center mt-32">
+        <div className="flex justify-center mt-28 p-11">
           <h1 className="font-Poppins text-[1.5em] text-center md:text-[2em] lg:text-[2.5em]">
             Apa <span className="text-[#307BC4] font-bold">pendapat</span>{" "}
             orang-orang tentang SEHA+
