@@ -120,6 +120,7 @@ export default function getStaticProps() {
           {Members.map((member, index) => (
             <div className="flex flex-col justify-center items-center space-y-0 md:space-y-5 mt-5 md:mt-11  self-center" key={index}>
               <Image
+              unoptimized
                 src={member.image}
                 alt="team-member"
                 width={100}
