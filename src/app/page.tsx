@@ -118,7 +118,7 @@ export default function getStaticProps() {
        <Navbar darkMode={true} />
       <section className="bg-[url('/hero.jpeg')] bg-cover bg-right md:bg-cover">
         <div className=" bg-gradient-to-r from-[#3D5B73]  to-transparent z-10 text-white font-Poppins">
-          <div className="h-fit min-h-[50vh] md:min-h-[90vh] grid md:grid-cols-2 p-7 md:p-14">
+          <div className="h-fit min-h-[50vh] md:min-h-[90vh] grid md:grid-cols-2 p-7 md:p-24">
             <div className="md:mt-16">
               <h1 className=" font-bold text-[7.5vw] md:text-[3em] mt-10">
                 SEHA <span className="text-red-500  lg:break-before-auto">+</span>
