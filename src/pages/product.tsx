@@ -76,7 +76,7 @@ export default function getStaticProps() {
       <section>
         <div className="grid grid-cols-1 md:auto-cols-auto lg:grid-cols-2 p-5 md:pl-28">
         <div className="flex flex-col md:flex-row justify-center items-center md:items-start  px-5 space-x-5 md:px-16 md:-space-x-14  md:-ml-44">
-        <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-28 -ml-6 md:-ml-0">
+        <div className="scale-50 md:scale-50  -mb-52 md:-mb-0 md:-mt-56 -mt-56 -ml-6 md:-ml-0">
          <DeviceFrameset device="iPhone X" color="black" >
          <div className="overflow-auto h-[1000px] w-full relative">
          <iframe src="/index.html" width="100%" height="100%" />
@@ -84,7 +84,7 @@ export default function getStaticProps() {
         </DeviceFrameset>{" "}
          </div>
             <div className="w-full">
-              <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
+              <h1 className="font-Poppins font-medium text-[24px] text-[#274760] mt-9 md:mt-0">
               AntenatalCare
               </h1>
               <h2 className="font-thin text-[1em] text-[#274760] mt-5">
@@ -107,7 +107,7 @@ export default function getStaticProps() {
         </DeviceFrameset>{" "}
          </div>
             <div className="w-full ">
-              <h1 className="font-Poppins font-medium text-[24px] text-[#274760]">
+              <h1 className="font-Poppins font-medium text-[24px] text-[#274760]  mt-9 md:mt-0">
               SEHA+
               </h1>
               <h2 className="font-thin text-[16px] text-[#274760] mt-5">

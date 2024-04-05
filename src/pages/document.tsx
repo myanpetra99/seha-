@@ -40,7 +40,7 @@ export default function getStaticProps() {
             Document
           </h1>
         </div>
-        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.5em] md:text-[2em] lg:text-[2.5em]">
+        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.2em] md:text-[2em] lg:text-[2.5em]">
           Selengkapnya mengenai SEHA+
         </h1>
         <div className="grid grid-cols-1  bg-[#F4F7FA] p-6 md:p-11 my-11 rounded-3xl">
