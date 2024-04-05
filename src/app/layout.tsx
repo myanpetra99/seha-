@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import Head from "next/head";
+
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  title: "SEHA+ Indonesia",
+  description: "Providing the best healthcare services to you and your family",
   openGraph: {
     title: 'SEHA+ Indonesia',
     description: 'Providing the best healthcare services to you and your family',
@@ -12,12 +16,12 @@ export const metadata: Metadata = {
     siteName: 'SEHA+ Indonesia',
     images: [
       {
-        url: 'https://seha.web.id/loving-nurse-with-bg.png',
+        url: './loving-nurse-with-bg.png',
         width: 800,
         height: 600,
       },
       {
-        url: 'https://seha.web.id/loving-nurse-with-bg.png',
+        url: '/loving-nurse-with-bg.png',
         width: 1800,
         height: 1600,
         alt: 'loving-nurse-with-bg.png',
@@ -28,13 +32,12 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children = null }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <Head>
+      <meta property="og:image" content="https://seha.web.id/loving-nurse-with-bg.png" />
+      </Head>
       <body className={inter.className}>{children}</body>
      
     </html>
