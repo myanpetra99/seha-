@@ -38,14 +38,14 @@ export default function getStaticProps() {
   return (
     <main>
        <Navbar darkMode={false} />
-      <section className=" bg-[url('/hero3.png')] bg-cover md:bg-cover bg-left-top md:bg-center h-fit min-h-screen flex flex-col items-center justify-center justify-items-center">
+      <section className=" bg-[url('/hero3.png')] bg-cover md:bg-cover bg-left-top md:bg-center h-fit md:min-h-screen flex flex-col items-center justify-start md:justify-center">
         <div className="p-7 md:p-24 h-fit  lg:p-28 md:px-[5vw]">
           <div className=" grid grid-cols-1 md:grid-cols-2  ">
             <div className="flex flex-col justify-center items-start pr-10">
-              <h1 className=" font-medium text-[2.5em] md:text-[3em] text-[#274760] leading-snug ">
+              <h1 className=" font-medium text-[2em] md:text-[3em] text-[#274760] leading-snug ">
                 Optimalkan Layanan Kesehatan Anda dengan SEHA+
               </h1>
-              <h2 className="font-thin text-[1em] md:text-[1.2em] text-[#274760] mt-11">
+              <h2 className="font-thin text-[1em] md:text-[1.5em] text-[#274760] mt-11">
                 Dengan aplikasi Seha, Anda dapat mempermudah pelayanan kesehatan
                 tanpa kendala.
               </h2>
