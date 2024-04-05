@@ -17,7 +17,7 @@ export default function getStaticProps() {
   return (
     <main>
          <Navbar darkMode={false} />
-      <section className="min-h-[50vh] px-5 md:px-24 mt-7 md:mt-52">
+      <section className="min-h-[50vh] px-5 md:px-24  mt-7 md:mt-44 md:mb-20">
         <div className="flex justify-center items-center space-x-5">
           <svg
             width="166"
@@ -35,7 +35,7 @@ export default function getStaticProps() {
           Contact Us
           </h1>
         </div>
-        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.2em] md:text-[1.5em] lg:text-[2em] ">
+        <h1 className="mt-11 font-Poppins text-[#274760] font-medium text-center text-[1.2em] md:text-[2.5vw] lg:text-[1.5em] ">
         Anda dapat menghubungi kami untuk informasi lebih lanjut
         </h1>
           {Contacts.map((contact, index) => (
