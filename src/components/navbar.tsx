@@ -10,14 +10,15 @@
   export default function Header(props: NavbarProps) {
     const pathname = usePathname()
 
+console.log(pathname)
     const [isNavOpen, setIsNavOpen] = useState(false); // initiate isNavOpen state with false
     const { darkMode } = props;
     const menu = [
       { title: "Home", url: "/" },
-      { title: "Product", url: "/product" },
-      { title: "About Us", url: "/about" },
-      { title: "Contact", url: "/contact" },
-      { title: "Document", url: "/document" },
+      { title: "Product", url: "/product/" },
+      { title: "About Us", url: "/about/" },
+      { title: "Contact", url: "/contact/" },
+      { title: "Document", url: "/document/" },
     ];
     return (
       
