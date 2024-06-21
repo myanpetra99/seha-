@@ -1,6 +1,7 @@
 import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
 import Image from "next/image";
+import Head from "next/head";
 
 export default function getStaticProps() {
   const Members = [
@@ -22,6 +23,11 @@ export default function getStaticProps() {
   ];
   return (
     <main>
+      <Head>
+      <title>About | SEHA+ Indonesia</title>
+      <meta name="viewport" content="initial-scale=1.0, width=device-width" />
+    </Head>
+
  <Navbar darkMode={false} />
       <section className=" px-10 md:px-24  mt-7 md:mt-44">
         <div className="flex justify-center items-center space-x-5">

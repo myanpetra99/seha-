@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { DeviceFrameset } from "react-device-frameset";
 import "react-device-frameset/styles/marvel-devices.css";
+import Head from "next/head";
 
 export default function getStaticProps() {
 
@@ -37,6 +38,10 @@ export default function getStaticProps() {
 
   return (
     <main>
+       <Head>
+      <title>Products | SEHA+ Indonesia</title>
+      <meta name="viewport" content="initial-scale=1.0, width=device-width" />
+    </Head>
        <Navbar darkMode={false} />
       <section className=" bg-[url('/hero3.png')] bg-cover md:bg-cover bg-left-top md:bg-center h-fit md:min-h-screen flex flex-col items-center justify-start md:justify-center">
         <div className="p-7 md:p-24 h-fit  lg:p-28 md:px-[5vw]">

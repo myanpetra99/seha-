@@ -7,7 +7,7 @@ import Head from "next/head";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "SEHA+ Indonesia",
+  title: "Home | SEHA+ Indonesia",
   description: "Providing the best healthcare services to you and your family",
   openGraph: {
     title: 'SEHA+ Indonesia',

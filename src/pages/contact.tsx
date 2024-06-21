@@ -1,5 +1,6 @@
 import Footer from "@/components/footer";
 import Navbar from "@/components/navbar";
+import Head from "next/head";
 
 export default function getStaticProps() {
   const Contacts = [
@@ -16,6 +17,10 @@ export default function getStaticProps() {
   ];
   return (
     <main>
+       <Head>
+      <title>Contact | SEHA+ Indonesia</title>
+      <meta name="viewport" content="initial-scale=1.0, width=device-width" />
+    </Head>
          <Navbar darkMode={false} />
       <section className="min-h-[50vh] px-5 md:px-24  mt-7 md:mt-44 mb-11 md:mb:20">
         <div className="flex justify-center items-center space-x-5">
